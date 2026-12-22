@@ -1,0 +1,8982 @@
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    margin: 0;
+    padding: 0;
+    background-color: #F3ECE4;
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 20px;
+}
+
+/* CONTENEDOR PRINCIPAL */
+
+.contenedor {
+    width: 90%;
+    max-width: 1280px;
+    margin: 0 auto;
+}
+
+/* ENCABEZADO */
+
+header {
+    background-color: #F3ECE4;
+}
+
+/* LOGO Y MENU */
+
+header .contenedor {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+/* LOGO */
+
+.logo {
+    width: 90px;
+    height: auto;
+    margin-left: -50px;
+
+}
+
+/* MENU DE NAVEGACION */
+
+.menu-navegacion ul {
+    list-style: none;
+    display: flex;
+    justify-content: flex-end;
+    align-items: center;
+    gap: 30px;
+    margin: 0;
+    padding: 25px 40px;
+}
+
+.menu-navegacion a {
+    font-family: 'Cormorant Garamond', serif;
+    font-weight: bold;
+    color: #302522;
+    text-decoration: none;
+    font-size: 25px;
+}
+
+.menu-navegacion a:hover {
+    color: #A52A2A;
+    text-decoration: none;
+}
+
+/* IMAGEN PRINCIPAL DEL HOME */
+.portada {
+    width: 100%;
+    height: 800px;
+    margin: 0;
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+
+    display: flex;
+    align-items: center;
+    position: relative;
+    overflow: hidden;
+}
+
+/* TITULO PRINCIPAL */
+
+.portada h1 {
+    font-family: 'Cormorant Garamond', serif;
+    color: #F8F0E8;
+    font-size: 150px;
+    font-weight: bold;
+    text-align: left;
+    max-width: 750px;
+    margin: 0;
+    padding: 0;
+}
+
+/* color de la palabra japón */
+
+/* POSICION DEL TITULO */
+
+.contenedor-portada {
+    position: absolute;
+    left: 4%;
+    top: 44%;
+    transform: translateY(-50%);
+
+    width: 48%;
+    text-align: left;
+}
+
+.contenedor-portada h1 {
+    font-family: 'Cormorant Garamond', serif;
+    line-height: 1;
+    margin: 0;
+}
+
+.contenedor-portada h1 span {
+    display: block;
+    white-space: nowrap;
+}
+
+
+.titulo-japon {
+    font-size: 100px;
+    font-weight: 700;
+    color: #F3ECE4;
+}
+
+.titulo-frase {
+    font-size: 110px;
+    font-weight: 700;
+    color: #F3ECE4;
+}
+
+.titulo-tradiciones {
+    font-size: 100px;
+    font-weight: 600;
+    color: #E66A60;
+}
+
+.descripcion-portada {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 23px;
+    color: #F3ECE4;
+    width: 85%;
+    max-width: 440px;
+    margin: 25px 0;
+    text-align: left;
+    line-height: 1.25;
+    position: relative;
+    left: 0;
+}
+
+.boton-portada {
+    display: inline-block;
+    margin-top: 10px;
+    position: relative;
+    top: 0;
+    padding: 14px 35px;
+    background-color: #681D29;
+    color: #F3ECE4;
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 24px;
+    font-weight: 600;
+    text-decoration: none;
+    transition: background-color 0.4s;
+
+}
+
+.boton-portada:hover {
+    background-color: #963B45;
+}
+
+
+/* SEGUNDA IMAGEN CON DEGRADADO OSCURO */
+
+.portada::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background-image:
+        linear-gradient(to right,
+            rgba(20, 8, 8, 0.65) 0%,
+            rgba(20, 8, 8, 0.30) 45%,
+            transparent 80%),
+        url("img/Linternas japonesas resplandecientes.png");
+
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+
+    opacity: 0;
+    transition: opacity 2s ease;
+    pointer-events: none;
+}
+
+/*CAMBIO DE IMAGEN AL PASAR EL MOUSE*/
+
+.portada:hover::before {
+    opacity: 1;
+}
+
+/*Logo en la barra y al lado letra*/
+.identidad {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+}
+
+.texto-logo {
+    display: flex;
+    flex-direction: column;
+    gap: 2px;
+}
+
+.nombre-japones {
+    font-family: 'Noto Serif JP', serif;
+    font-size: 26px;
+    font-weight: 700;
+    color: #302522;
+}
+
+.subtitulo-logo {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 20px;
+    color: #A52A2A;
+}
+
+/* SECCIÓN DESCUBRIR */
+.Descubrir {
+    background-color: #F3ECE4;
+    padding: 120px 0;
+    position: relative;
+    overflow: hidden;
+}
+
+/* ORGANIZACIÓN CON FLEXBOX */
+
+.contenido-descubrir {
+    display: flex;
+    align-items: center;
+    gap: 60px;
+}
+
+/* COLUMNA IZQUIERDA TEXTO */
+
+.texto-descubrir {
+    flex: 1;
+    min-width: 0;
+}
+
+.texto-descubrir h2 {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 46px;
+    font-weight: 700;
+    color: #302522;
+    margin-bottom: 20px;
+}
+
+.texto-descubrir p {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 22px;
+    font-weight: 500;
+    color: #302522;
+    line-height: 1.4;
+    margin-bottom: 20px;
+}
+
+/* BOTÓN CONOCER MÁS */
+
+.boton-descubrir {
+    display: inline-block;
+    background-color: #681D29;
+    color: #F3ECE4;
+    border: 1px solid #681D29;
+    padding: 12px 30px;
+    margin-top: 10px;
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 22px;
+    font-weight: 600;
+    cursor: pointer;
+}
+
+.boton-descubrir:hover {
+    background-color: #963B45;
+    border-color: #963B45;
+}
+
+/* COLUMNA DERECHA: IMAGEN */
+
+.imagen-descubrir {
+    flex: 1;
+    min-width: 0;
+    position: relative;
+    overflow: hidden;
+}
+
+/* FOTOGRAFÍA */
+
+.imagen-descubrir img {
+    display: block;
+    width: 100%;
+    height: 450px;
+    object-fit: cover;
+    transition: transform 0.4s ease;
+}
+
+/* CAPA ROJA Y TEXTO */
+
+.capa-roja {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-color: rgba(104, 29, 41, 0.65);
+    opacity: 0;
+    transition: opacity 0.4s ease;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.capa-roja h3 {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 36px;
+    color: #F3ECE4;
+    text-align: center;
+    padding: 20px;
+}
+
+/* EFECTO HOVER */
+
+.imagen-descubrir:hover img {
+    transform: scale(1.05);
+}
+
+.imagen-descubrir:hover .capa-roja {
+    opacity: 1;
+}
+
+/* CONTENEDOR DEL TEXTO */
+
+.informacion-kitsune {
+    width: 90%;
+    text-align: center;
+}
+
+/* TEXTO JAPONÉS */
+
+.texto-japones {
+    display: block;
+    font-family: 'Noto Serif JP', serif;
+    font-size: 26px;
+    color: #F3ECE4;
+    margin-bottom: 5px;
+}
+
+/* TÍTULO */
+.informacion-kitsune h3 {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 40px;
+    font-weight: 700;
+    color: #F3ECE4;
+    margin-top: 0;
+    margin-bottom: 0;
+}
+
+/* PARRAFO */
+
+.informacion-kitsune p {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 23px;
+    font-weight: 500;
+    color: #F3ECE4;
+    line-height: 1.3;
+    margin-top: 0;
+    margin-bottom: 0;
+    padding: 0;
+}
+
+/* SECCIÓN FESTIVALES */
+.festivales {
+    background-color: #F3ECE4;
+    padding: 100px 0;
+    position: relative;
+    overflow: hidden;
+}
+
+.introduccion-festivales {
+    margin-left: 55px;
+    margin-right: 55px;
+    margin-bottom: 40px;
+}
+
+.festivales h2 {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 48px;
+    color: #302522;
+    margin: 0 0 15px;
+}
+
+.introduccion-festivales p {
+    font-size: 22px;
+    line-height: 1.4;
+    color: #302522;
+    max-width: 800px;
+    margin: 0 0 14px;
+    font-family: 'Cormorant Garamond', serif;
+    font-weight: 500;
+}
+
+/* ESTRUCTURA DEL CARRUSEL */
+.zona-carrusel {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    width: 100%;
+}
+
+.ventana-carrusel {
+    flex: 1;
+    min-width: 0;
+    overflow: hidden;
+}
+
+.carrusel-festivales {
+    display: flex;
+    width: 200%;
+    transition: transform 0.7s ease;
+}
+
+.grupo-tarjetas {
+    display: flex;
+    width: 50%;
+    flex-shrink: 0;
+    gap: 25px;
+    align-items: stretch;
+}
+
+.tarjeta-festival {
+    flex: 1;
+    min-width: 0;
+    display: flex;
+    flex-direction: column;
+}
+
+.imagenes-festival {
+    position: relative;
+    width: 100%;
+    height: 350px;
+    overflow: hidden;
+    border-radius: 12px;
+}
+
+.imagenes-festival img {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+/* DESPLAZAMIENTO DEL CARRUSEL */
+
+#grupo-1,
+#grupo-2 {
+    display: none;
+}
+
+#grupo-1:checked~.zona-carrusel .carrusel-festivales {
+    transform: translateX(0);
+}
+
+#grupo-2:checked~.zona-carrusel .carrusel-festivales {
+    transform: translateX(-50%);
+}
+
+/* FLECHAS DEL CARRUSEL CON FLOR JAPONESA */
+
+.flecha-anterior,
+.flecha-siguiente {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    width: 65px;
+    height: 65px;
+    flex-shrink: 0;
+
+    background: url("img/logo de boton de inicio.png") center / contain no-repeat;
+    background-color: transparent;
+
+    color: #FFF7E8;
+    font-size: 25px;
+    font-weight: bold;
+
+    border: none;
+    border-radius: 0;
+    box-shadow: none;
+
+    cursor: pointer;
+    transition: transform 0.3s ease;
+}
+
+/* EFECTO AL PASAR EL MOUSE */
+
+.flecha-anterior:hover,
+.flecha-siguiente:hover {
+    background-color: transparent;
+    transform: scale(1.1);
+}
+
+/* EFECTO DE CAMBIO DE FOTOGRAFÍA Y ZOOM */
+
+.foto-secundaria {
+    opacity: 0;
+    transform: scale(1);
+    transition: opacity 0.5s ease, transform 0.7s ease;
+}
+
+.imagenes-festival:hover .foto-secundaria {
+    opacity: 1;
+    transform: scale(1.08);
+}
+
+#Descubrir {
+    min-height: 100px;
+    display: flex;
+    align-items: center;
+    box-sizing: border-box;
+}
+
+/* SECCIÓN CULTURA */
+.cultura {
+    background-color: #681D29;
+    background-image: none;
+    padding: 80px 0;
+    color: #F3ECE4;
+    position: relative;
+    overflow: hidden;
+}
+
+.introduccion-cultura {
+    margin-bottom: 35px;
+}
+
+.introduccion-cultura h2 {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 48px;
+    margin-bottom: 15px;
+}
+
+.introduccion-cultura p {
+    font-size: 20px;
+    line-height: 1.5;
+}
+
+/* DISTRIBUCIÓN DE LOS BLOQUES */
+.composicion-cultura {
+    display: flex;
+    gap: 25px;
+    height: 650px;
+}
+
+.cultura-izquierda {
+    width: 40%;
+    flex-shrink: 0;
+}
+
+.cultura-derecha {
+    flex: 1;
+    min-width: 0;
+    height: 650px;
+    display: flex;
+    flex-direction: column;
+    gap: 25px;
+}
+
+.cultura-superior {
+    display: flex;
+    width: 100%;
+    height: 312.5px;
+    flex-shrink: 0;
+    gap: 25px;
+}
+
+.cultura-inferior {
+    width: 100%;
+    height: 312.5px;
+    flex-shrink: 0;
+}
+
+/* BLOQUES INTERACTIVOS */
+
+.bloque-cultura {
+    position: relative;
+    width: 100%;
+    height: 100%;
+    flex: 1;
+    min-width: 0;
+    overflow: hidden;
+    border-radius: 12px;
+}
+
+.bloque-cultura input {
+    display: none;
+}
+
+.imagen-cultura {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    opacity: 0;
+    pointer-events: none;
+    cursor: pointer;
+    transition: opacity 0.6s ease;
+}
+
+.imagen-cultura img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.texto-cultura {
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    width: 100%;
+    padding: 25px;
+    box-sizing: border-box;
+    background: linear-gradient(transparent, rgba(0, 0, 0, 0.85));
+    color: #F3ECE4;
+}
+
+.titulo-cultura {
+    display: block;
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 30px;
+    font-weight: 700;
+    margin: 0 0 10px;
+}
+
+.descripcion-cultura {
+    display: block;
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 22px;
+    font-weight: 500;
+    line-height: 1.4;
+    margin-bottom: 10px;
+}
+
+.texto-cultura>span:last-child {
+    display: block;
+    font-size: 20px;
+    font-weight: bold;
+}
+
+/* CAMBIO DE IMÁGENES AL HACER CLIC */
+
+#vestimenta-1:checked~.cultura-foto-1,
+#vestimenta-2:checked~.cultura-foto-2,
+#vestimenta-3:checked~.cultura-foto-3 {
+    opacity: 1;
+    pointer-events: auto;
+    z-index: 1;
+}
+
+/* CAMBIO DE IMÁGENES DE GASTRONOMÍA */
+
+#gastronomia-1:checked~.cultura-foto-1,
+#gastronomia-2:checked~.cultura-foto-2,
+#gastronomia-3:checked~.cultura-foto-3 {
+    opacity: 1;
+    pointer-events: auto;
+    z-index: 1;
+}
+
+/* CAMBIO DE IMÁGENES DE MÚSICA Y DANZA */
+
+#musica-1:checked~.cultura-foto-1,
+#musica-2:checked~.cultura-foto-2,
+#musica-3:checked~.cultura-foto-3 {
+    opacity: 1;
+    pointer-events: auto;
+    z-index: 1;
+}
+
+/* CAMBIO DE IMÁGENES DE RITUALES Y CREENCIAS */
+
+#ritual-1:checked~.cultura-foto-1,
+#ritual-2:checked~.cultura-foto-2,
+#ritual-3:checked~.cultura-foto-3 {
+    opacity: 1;
+    pointer-events: auto;
+    z-index: 1;
+}
+
+/* PIE DE PÁGINA */
+
+/* FOOTER CON TRANSICIÓN DIFUMINADA */
+
+.pie-pagina {
+    background-color: #302522;
+    color: #F3ECE4;
+    padding: 70px 0 25px;
+    font-family: "Cormorant Garamond", serif;
+}
+
+/* DEGRADADO ENTRE CONTACTO Y FOOTER */
+
+.pie-pagina::before {
+    content: "";
+    position: absolute;
+
+    left: 0;
+    right: 0;
+    bottom: 100%;
+
+    height: 100px;
+
+    background: linear-gradient(to bottom,
+            #F3ECE4 0%,
+            #D0BDB4 35%,
+            #80615B 70%,
+            #302522 100%);
+
+    pointer-events: none;
+}
+
+.contenido-pie {
+    display: flex;
+    justify-content: space-between;
+    gap: 50px;
+    padding-bottom: 40px;
+}
+
+.columna-pie {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+}
+
+.columna-footer {
+    width: 30%;
+}
+
+.identidad-footer {
+    display: flex;
+    align-items: center;
+    margin-bottom: 20px;
+}
+
+.columna-footer h3 {
+    font-size: 26px;
+    font-weight: 600;
+    margin: 0 0 20px;
+}
+
+.columna-footer h4 {
+    font-size: 20px;
+    margin: 0 0 15px;
+}
+
+.columna-footer p {
+    font-size: 20px;
+    line-height: 28px;
+    margin: 0 0 12px;
+}
+
+.columna-footer a {
+    display: block;
+    font-size: 20px;
+    color: #F3ECE4;
+    text-decoration: none;
+    margin-bottom: 8px;
+}
+
+.columna-footer a:hover {
+    color: #C9AB83;
+}
+
+.identidad-footer h3 {
+    margin: 0;
+}
+
+.identidad-footer img {
+    width: 50px;
+    height: 50px;
+    object-fit: contain;
+    margin-right: 15px;
+}
+
+.identidad-pie {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+}
+
+.identidad-pie img {
+    width: 55px;
+    height: auto;
+}
+
+.columna-pie h3 {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 28px;
+    margin: 0 0 20px;
+}
+
+.identidad-pie h3 {
+    margin: 0;
+}
+
+.columna-pie h4 {
+    font-size: 18px;
+    margin: 15px 0;
+}
+
+.columna-pie p {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 20px;
+    font-weight: 500;
+    line-height: 1.5;
+    margin: 0 0 10px;
+}
+
+.pie-pagina a {
+    color: #F3ECE4;
+    text-decoration: none;
+    margin-bottom: 10px;
+    transition: color 0.3s;
+}
+
+.pie-pagina .contenedor {
+    width: 1200px;
+    margin: 0 auto;
+}
+
+.pie-pagina a:hover {
+    color: #E7B7B2;
+}
+
+.pie-inferior {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border-top: 1px solid #79625B;
+    padding-top: 25px;
+    font-size: 20px;
+}
+
+.pie-inferior p,
+.pie-inferior a {
+    margin: 0;
+}
+
+/* BOTÓN VOLVER AL INICIO */
+
+.boton-arriba {
+    position: fixed;
+    bottom: 20px;
+    right: 20px;
+    width: 65px;
+    height: 65px;
+    background: transparent;
+    border: none;
+    border-radius: 0;
+    z-index: 1000;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-decoration: none;
+}
+
+.boton-arriba img {
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+}
+
+.boton-arriba span {
+    position: absolute;
+    color: #F3ECE4;
+    font-size: 30px;
+    line-height: 1;
+    font-family: Arial, sans-serif;
+}
+
+.boton-arriba:hover {
+    transform: scale(1.08);
+    transition: transform 0.3s ease;
+}
+
+/* ANIMACIÓN DE ENTRADA DE LA PORTADA */
+
+@keyframes aparecer-portada {
+    from {
+        opacity: 0;
+        transform: translateY(25px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+.titulo-japon,
+.titulo-frase,
+.titulo-tradiciones,
+.descripcion-portada {
+    animation: aparecer-portada 1s ease both;
+}
+
+.titulo-japon {
+    animation-delay: 0.2s;
+}
+
+.titulo-frase {
+    animation-delay: 0.4s;
+}
+
+.titulo-tradiciones {
+    animation-delay: 0.6s;
+}
+
+.descripcion-portada {
+    animation-delay: 0.8s;
+}
+
+.boton-portada {
+    animation: none;
+    background-color: transparent;
+    transition: transform 0.3s ease;
+}
+
+.boton-portada:hover {
+    background-color: transparent;
+    transform: scale(1.08);
+}
+
+/* SECCIÓN EXPERIENCIA Y CONTACTO */
+.contacto {
+    background-color: #F3ECE4;
+    padding: 100px 0;
+    position: relative;
+}
+
+/* INTRODUCCIÓN */
+
+.introduccion-contacto {
+    text-align: center;
+    margin-bottom: 60px;
+}
+
+.introduccion-contacto h2 {
+    font-family: "Cormorant Garamond", serif;
+    font-size: 55px;
+    color: #681D29;
+    margin-bottom: 20px;
+}
+
+.introduccion-contacto p {
+    color: #302522;
+    font-size: 20px;
+    line-height: 1.8;
+    max-width: 750px;
+    margin: 0 auto;
+}
+
+/* VIDEO Y MAPA */
+
+.contenido-contacto {
+    display: flex;
+    gap: 30px;
+}
+
+.bloque-contacto {
+    flex: 1;
+    min-width: 0;
+}
+
+.bloque-contacto h3 {
+    font-family: "Cormorant Garamond", serif;
+    font-size: 30px;
+    color: #681D29;
+    margin-bottom: 20px;
+}
+
+.marco-multimedia {
+    width: 100%;
+    height: 320px;
+    border-radius: 12px;
+    overflow: hidden;
+}
+
+.marco-multimedia iframe {
+    width: 100%;
+    height: 100%;
+    border: none;
+}
+
+/* CONTACTO POR CORREO */
+
+.mensaje-contacto {
+    text-align: center;
+    margin-top: 80px;
+}
+
+.mensaje-contacto h3 {
+    font-family: "Cormorant Garamond", serif;
+    font-size: 42px;
+    color: #681D29;
+    margin-bottom: 15px;
+}
+
+.mensaje-contacto p {
+    font-size: 20px;
+    color: #302522;
+    line-height: 1.8;
+    margin-bottom: 30px;
+}
+
+.boton-contacto {
+    display: inline-block;
+    padding: 15px 40px;
+    background-color: #681D29;
+    color: #F3ECE4;
+    text-decoration: none;
+    border-radius: 5px;
+    transition: 0.3s ease;
+}
+
+.boton-contacto:hover {
+    background-color: #963B45;
+    transform: scale(1.05);
+}
+
+/* BOTONES DE CONTACTO */
+
+.botones-contacto {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 20px;
+    flex-wrap: wrap;
+}
+
+/* PRECIO DE LAS EXPERIENCIAS */
+
+.precio-experiencia {
+    font-family: "Cormorant Garamond", serif;
+    font-size: 28px;
+    font-weight: 700;
+    color: #681D29;
+    margin-top: 15px;
+    margin-bottom: 15px;
+}
+
+/* BOTÓN DE RESERVA */
+
+.boton-reserva {
+    display: inline-block;
+    background-color: #681D29;
+    color: #F3ECE4;
+    padding: 12px 22px;
+    border-radius: 5px;
+    text-decoration: none;
+    font-size: 16px;
+    transition: 0.3s ease;
+}
+
+.boton-reserva:hover {
+    background-color: #963B45;
+    transform: translateY(-3px);
+}
+
+/* VENTANA INFORMATIVA DE FESTIVALES */
+
+.ventana-festival {
+    position: fixed;
+    inset: 0;
+    background-color: rgba(0, 0, 0, 0.7);
+    display: none;
+    align-items: center;
+    justify-content: center;
+    padding: 20px;
+    z-index: 2000;
+}
+
+.ventana-festival:target {
+    display: flex;
+}
+
+.contenido-ventana p {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 22px;
+    font-weight: 500;
+    line-height: 1.6;
+    margin-bottom: 15px;
+}
+
+.contenido-ventana h2 {
+    font-family: "Cormorant Garamond", serif;
+    font-size: 42px;
+    color: #681D29;
+    margin-bottom: 20px;
+}
+
+.cerrar-ventana {
+    position: absolute;
+    top: 12px;
+    right: 20px;
+    color: #681D29;
+    font-size: 35px;
+    text-decoration: none;
+    line-height: 1;
+}
+
+.cerrar-ventana:hover {
+    color: #963B45;
+}
+
+/* FAROLITOS JAPONESES FLOTANTES */
+
+.farolito {
+    position: absolute;
+    height: auto;
+    z-index: 1;
+    pointer-events: none;
+    animation: flotar-farolito 4s ease-in-out infinite;
+}
+
+/* FAROLITO SUPERIOR IZQUIERDO */
+.farolito-izquierdo {
+    width: 260px;
+    top: 15px;
+    left: 10px;
+}
+
+
+/* MOVIMIENTO SUAVE */
+
+@keyframes flotar-farolito {
+
+    0%,
+    100% {
+        transform: translateY(0);
+    }
+
+    50% {
+        transform: translateY(15px);
+    }
+}
+
+
+.textura-portada {
+    position: absolute;
+
+    width: 950px;
+    height: auto;
+
+    top: 50%;
+    left: 50%;
+
+    transform: translate(-50%, -50%) rotate(90deg) scaleX(-1);
+
+    opacity: 0.55;
+
+    z-index: 1;
+    pointer-events: none;
+}
+
+/* TEXTO Y BOTÓN POR ENCIMA DE LA TEXTURA */
+
+.contenedor-portada {
+    position: relative;
+    z-index: 2;
+}
+
+/* SEPARADOR DE TINTA ENTRE FESTIVALES Y CULTURA */
+
+.separador-tinta {
+    position: relative;
+    width: 100%;
+    height: 50px;
+    background-color: #681D29;
+}
+
+.separador-tinta img {
+    position: absolute;
+    width: 100%;
+    height: 80px;
+    top: -45px;
+    left: 0;
+    object-fit: fill;
+    pointer-events: none;
+}
+
+/* SEPARADOR ENTRE CULTURA Y CONTACTO */
+
+.separador-tinta-inferior {
+    position: relative;
+    width: 100%;
+    height: 50px;
+    background-color: #F3ECE4;
+}
+
+.separador-tinta-inferior img {
+    position: absolute;
+    width: 100%;
+    height: 80px;
+    top: -35px;
+    left: 0;
+    object-fit: fill;
+    transform: rotate(180deg);
+    pointer-events: none;
+}
+
+
+.decoracion-contacto {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    object-fit: fill;
+    pointer-events: none;
+    z-index: 1;
+}
+
+.contacto .contenedor {
+    position: relative;
+    z-index: 2;
+}
+
+.decoracion-descubrir {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    object-fit: fill;
+    pointer-events: none;
+    z-index: 1;
+}
+
+.Descubrir .contenedor {
+    position: relative;
+    z-index: 2;
+}
+
+/* DECORACIÓN CENTRADA CON BORDES DIFUMINADOS */
+
+.cultura::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+
+    background-image: url("img/decoracion 3.png");
+    background-repeat: no-repeat;
+    background-position: center center;
+    background-size: 100% 100%;
+
+    opacity: 0.35;
+
+    -webkit-mask-image: linear-gradient(to bottom,
+            transparent 0%,
+            black 12%,
+            black 88%,
+            transparent 100%);
+
+    mask-image: linear-gradient(to bottom,
+            transparent 0%,
+            black 12%,
+            black 88%,
+            transparent 100%);
+
+    pointer-events: none;
+    z-index: 0;
+}
+
+/* CONTENIDO POR ENCIMA */
+
+.cultura .contenedor {
+    position: relative;
+    z-index: 2;
+}
+
+.decoracion-sakura {
+    position: absolute;
+    top: 0;
+    right: 0;
+
+    width: 750px;
+    max-width: 60%;
+    height: auto;
+
+    opacity: 1;
+
+    pointer-events: none;
+    z-index: 0;
+}
+
+/* BOTONES JAPONESES */
+
+.boton-portada,
+.boton-descubrir,
+.boton-contacto {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+
+    width: 300px;
+    height: 90px;
+    box-sizing: border-box;
+
+    background-image: url("img/boton 1.png");
+    background-size: contain;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-color: transparent;
+
+    border: none;
+    border-radius: 0;
+    box-shadow: none;
+
+    color: #FFF7E8;
+    font-family: "Cormorant Garamond", serif;
+    font-size: 23px;
+    font-weight: 700;
+    text-decoration: none;
+    padding: 0;
+
+    cursor: pointer;
+    transition: transform 0.3s ease;
+}
+
+/* EFECTO AL PASAR EL MOUSE */
+
+.boton-descubrir:hover,
+.boton-contacto:hover {
+    background-color: transparent;
+    box-shadow: none;
+    transform: scale(1.05);
+}
+
+/* DECORACIÓN DEL MENÚ DE NAVEGACIÓN */
+
+.menu-navegacion a {
+    position: relative;
+    display: inline-block;
+    text-decoration: none;
+}
+
+/* IMAGEN DECORATIVA */
+
+.menu-navegacion a::after {
+    content: "";
+    position: absolute;
+
+    width: 160%;
+    height: 35px;
+
+    left: 50%;
+    bottom: -12px;
+
+    background-image: url("img/linea de barra.png");
+    background-size: contain;
+    background-position: center;
+    background-repeat: no-repeat;
+
+    transform: translateX(-50%) scaleX(0);
+    opacity: 0;
+
+    transition: transform 0.3s ease, opacity 0.3s ease;
+}
+
+/* APARECE AL PASAR EL MOUSE */
+
+.menu-navegacion a:hover::after {
+    transform: translateX(-50%) scaleX(1);
+    opacity: 1;
+}
+
+/* BOTONES DESCUBRIR MÁS DE LOS FESTIVALES */
+.tarjeta-festival>a {
+    display: inline-block;
+    background-color: #681D29;
+    color: #FFF7E8;
+    font-family: "Cormorant Garamond", serif;
+    font-size: 20px;
+    font-weight: 700;
+    padding: 10px 24px;
+    border: 1px solid #C58A36;
+    border-radius: 4px;
+    text-decoration: none;
+    transition: 0.3s ease;
+    margin-top: auto;
+    align-self: flex-start;
+}
+
+/* EFECTO AL PASAR EL MOUSE */
+
+.tarjeta-festival>a:hover {
+    background-color: #963B45;
+    transform: translateY(-3px);
+}
+
+.contenido-ventana {
+    position: relative;
+    background-color: #F3ECE4;
+    background-image: url("img/Patrón Seigaiha en degradado rojizo.png");
+    background-repeat: no-repeat;
+    background-position: right bottom;
+    background-size: cover;
+
+    width: 90%;
+    max-width: 550px;
+    max-height: 650px;
+    overflow-y: auto;
+
+    padding: 40px;
+    box-sizing: border-box;
+    border-radius: 12px;
+
+    color: #302522;
+    z-index: 1;
+}
+
+.portada {
+    background-image:
+        linear-gradient(to right,
+            rgba(20, 8, 8, 0.65) 0%,
+            rgba(20, 8, 8, 0.30) 45%,
+            transparent 80%),
+        url("img/mujeres con vestido.jpg");
+
+
+    background-size: cover;
+    background-position: center;
+}
+
+/* PALABRAS DESTACADAS DE MATSURI */
+
+.texto-descubrir strong {
+    font-weight: 700;
+}
+
+.texto-descubrir .resaltado-matsuri {
+    color: #A52A2A;
+    font-weight: 700;
+}
+
+.texto-descubrir .texto-subrayado {
+    text-decoration: underline;
+    text-decoration-color: #B85C63;
+    text-underline-offset: 4px;
+    font-weight: 600;
+}
+
+/* TEXTO DESTACADO DE FESTIVALES */
+
+.festivales strong {
+    font-weight: 700;
+    color: #302522;
+}
+
+.festivales .resaltado-festival {
+    color: #A52A2A;
+    font-weight: 700;
+    text-decoration: underline;
+    text-decoration-color: #C58A36;
+    text-underline-offset: 4px;
+}
+
+/* TEXTO DESTACADO DE CULTURA */
+.cultura p {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 22px;
+    font-weight: 500;
+    line-height: 1.6;
+}
+
+.cultura p strong {
+    color: #FFFFFF;
+    font-weight: 700;
+}
+
+.cultura .resaltado-cultura {
+    color: #F2D49B;
+    font-weight: 700;
+    text-decoration: underline;
+    text-decoration-color: #F2D49B;
+    text-underline-offset: 4px;
+}
+
+/* TEXTO DESTACADO DE CONTACTO */
+.contacto p {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 22px;
+    font-weight: 500;
+    line-height: 1.6;
+}
+
+.contacto p strong {
+    font-weight: 700;
+    color: #302522;
+}
+
+.contacto .resaltado-contacto {
+    color: #681D29;
+    font-weight: 700;
+    text-decoration: underline;
+    text-decoration-color: #C58A36;
+    text-underline-offset: 4px;
+}
+
+/* ================================= */
+/* PAGINA HISTORIA DE LOS MATSURI    */
+/* ================================= */
+
+.identidad-historia {
+    text-decoration: none;
+    color: #302522;
+}
+
+.menu-navegacion a.menu-activo {
+    color: #681D29;
+    border-bottom: none;
+    text-decoration: none;
+}
+
+/* PORTADA HISTORIA */
+
+.portada-historia {
+    background-color: #F3ECE4;
+    position: relative;
+    overflow: hidden;
+    padding: 25px 0 100px;
+}
+
+.contenedor-historia {
+    width: 1200px;
+    margin: 0 auto;
+}
+
+/* RUTA DE NAVEGACION */
+
+.ruta-historia {
+    font-family: 'Noto Serif JP', serif;
+    font-size: 16px;
+    letter-spacing: 4px;
+    color: #963B45;
+    border-bottom: 1px solid #C9AB83;
+    width: 280px;
+    padding-bottom: 12px;
+    margin-bottom: 30px;
+}
+
+.ruta-historia a {
+    color: #302522;
+    text-decoration: none;
+}
+
+.ruta-historia a:hover {
+    color: #963B45;
+}
+
+/* COMPOSICION DE DOS COLUMNAS */
+
+.composicion-historia {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+/* COLUMNA IZQUIERDA */
+
+.texto-portada-historia {
+    width: 48%;
+    position: relative;
+    z-index: 1;
+}
+
+.subtitulo-historia {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 22px;
+    font-weight: 700;
+    letter-spacing: 2px;
+    color: #681D29;
+}
+
+.texto-portada-historia h1 {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 85px;
+    line-height: 90px;
+    font-weight: 700;
+    color: #302522;
+    margin: 25px 0;
+}
+
+.texto-portada-historia h1 span {
+    display: block;
+    color: #681D29;
+    font-style: italic;
+}
+
+.linea-historia {
+    width: 100px;
+    height: 3px;
+    background-color: #963B45;
+    margin: 25px 0;
+}
+
+.texto-portada-historia p {
+    font-size: 27px;
+    line-height: 35px;
+    color: #302522;
+    width: 460px;
+    margin-bottom: 35px;
+}
+
+/* BOTON PRINCIPAL */
+
+.boton-historia {
+    display: inline-block;
+    background-color: #681D29;
+    color: #F3ECE4;
+    border: 3px solid #F4A640;
+    border-radius: 30px;
+    padding: 12px 30px;
+    font-size: 24px;
+    font-weight: 600;
+    text-decoration: none;
+    transition: background-color 0.3s;
+}
+
+.boton-historia:hover {
+    background-color: #963B45;
+}
+
+/* COLUMNA DERECHA */
+
+.imagen-portada-historia {
+    width: 48%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.imagen-portada-historia img {
+    width: 490px;
+    height: auto;
+    display: block;
+    border: 1px solid #C9AB83;
+}
+
+.japones-vertical-historia {
+    font-family: 'Noto Serif JP', serif;
+    font-size: 45px;
+    line-height: 60px;
+    color: #681D29;
+    text-align: center;
+}
+
+/* ONDAS DECORATIVAS */
+
+.ondas-historia {
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    width: 100%;
+    height: 65px;
+}
+
+.kanji-fondo-historia {
+    position: absolute;
+    font-family: 'Noto Serif JP', serif;
+    font-size: 530px;
+    font-weight: 400;
+    line-height: 1;
+    color: #681D29;
+    opacity: 0.05;
+    top: 50%;
+    left: 35%;
+    transform: translate(-50%, -50%);
+    z-index: -1;
+    pointer-events: none;
+}
+
+/* DECORACION DEL GRABADO */
+
+.imagen-portada-historia {
+    position: relative;
+    z-index: 1;
+}
+
+.circulo-historia {
+    position: absolute;
+    width: 570px;
+    height: 570px;
+    border-radius: 50%;
+    background-color: #681D29;
+    opacity: 0.08;
+    top: -20px;
+    left: -40px;
+    z-index: -2;
+}
+
+.marco-grabado-historia {
+    position: relative;
+    width: 490px;
+}
+
+.marco-rojo-historia {
+    position: absolute;
+    width: 490px;
+    height: 554px;
+    background-color: #681D29;
+    top: 15px;
+    left: 15px;
+    z-index: -1;
+}
+
+.marco-grabado-historia img {
+    width: 490px;
+    height: auto;
+    display: block;
+    border: 1px solid #C9AB83;
+}
+
+/* SELLO JAPONES */
+
+.sello-historia {
+    position: absolute;
+    bottom: 45px;
+    left: -25px;
+    width: 75px;
+    height: 75px;
+    background-color: #963B45;
+    border: 4px solid #F3ECE4;
+    color: #F3ECE4;
+    font-family: 'Noto Serif JP', serif;
+    font-size: 45px;
+    line-height: 75px;
+    text-align: center;
+}
+
+/* REFERENCIA DEL GRABADO */
+
+.referencia-grabado {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 19px;
+    font-weight: 700;
+    letter-spacing: 2px;
+    color: #681D29;
+    text-align: right;
+    margin-top: 30px;
+}
+
+.marco-grabado-historia {
+    width: 490px;
+    height: 610px;
+    position: relative;
+}
+
+.marco-grabado-historia img:hover {
+    width: 500px;
+    margin-left: -5px;
+    margin-top: -5px;
+    transition: width 0.4s ease, margin 0.4s ease;
+}
+
+.referencia-grabado {
+    position: absolute;
+    bottom: 0;
+    right: 0;
+}
+
+/* =================================
+   HISTORIA - SECCION ORIGEN
+================================= */
+
+.origen-historia {
+    background-color: #E8DCC8;
+    padding: 80px 0;
+    border-bottom: 4px solid #681D29;
+}
+
+.contenedor-origen {
+    width: 1200px;
+    margin: 0 auto;
+}
+
+/* Encabezado */
+
+.encabezado-origen {
+    display: flex;
+    align-items: center;
+}
+
+.encabezado-origen p {
+    font-size: 18px;
+    font-weight: bold;
+    color: #681D29;
+    margin: 0 25px 0 0;
+}
+
+.linea-origen {
+    width: 75%;
+    height: 1px;
+    background-color: #C9AB83;
+}
+
+/* Titulo y circulo */
+
+.presentacion-origen {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 35px 30px 45px 0;
+}
+
+.titulo-origen {
+    width: 800px;
+}
+
+.titulo-origen h2 {
+    font-family: "Cormorant Garamond", serif;
+    font-size: 55px;
+    font-weight: 600;
+    line-height: 60px;
+    color: #302522;
+    margin: 0;
+}
+
+.titulo-origen h2 span {
+    color: #681D29;
+    font-style: italic;
+    font-size: 55px;
+}
+
+.titulo-origen p {
+    font-family: "Cormorant Garamond", serif;
+    font-size: 28px;
+    font-style: italic;
+    color: #681D29;
+    margin: 20px 0 0;
+}
+
+.circulo-origen {
+    width: 280px;
+    height: 280px;
+    border-radius: 50%;
+    background-color: rgba(104, 29, 41, 0.09);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.circulo-origen span {
+    font-family: "Noto Serif JP", serif;
+    font-size: 90px;
+    color: #681D29;
+}
+
+/* Pergamino */
+
+.marco-origen {
+    border: 2px solid #C9AB83;
+    padding: 5px;
+    background-color: #F3ECE4;
+}
+
+.extremo-pergamino {
+    height: 18px;
+    background-color: #302522;
+    border-bottom: 3px solid #C9AB83;
+}
+
+.interior-pergamino {
+    background-color: #F0E5D0;
+    padding: 25px;
+}
+
+.imagen-agricultura {
+    display: block;
+    width: 100%;
+    height: auto;
+}
+
+.referencia-origen {
+    font-size: 16px;
+    color: #806C50;
+    text-align: right;
+    margin: 10px 0 0;
+}
+
+/* Tres conceptos */
+
+.columnas-origen {
+    display: flex;
+    justify-content: space-between;
+    padding: 45px 0;
+}
+
+.concepto-origen {
+    width: 29%;
+    padding: 0 15px;
+    border-right: 1px solid #C9AB83;
+}
+
+.concepto-origen:last-child {
+    border-right: none;
+}
+
+.concepto-origen span {
+    font-family: "Noto Serif JP", serif;
+    font-size: 55px;
+    color: #681D29;
+    transition: color 0.5s;
+}
+
+.concepto-origen h3 {
+    font-family: "Cormorant Garamond", serif;
+    font-size: 36px;
+    color: #302522;
+    margin: 10px 0;
+}
+
+.linea-concepto {
+    width: 45px;
+    height: 2px;
+    background-color: #C9AB83;
+    margin: 15px 0;
+    position: relative;
+    left: 0;
+    transition: left 0.6s;
+}
+
+.concepto-origen:hover .linea-concepto {
+    left: 110px;
+}
+
+.texto-ceremonia:hover .linea-concepto {
+    left: 180px;
+}
+
+.concepto-origen p {
+    font-size: 20px;
+    line-height: 30px;
+    color: #302522;
+    margin: 0;
+}
+
+/* Ceremonia */
+
+.ceremonia-origen {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border-top: 1px solid #C9AB83;
+    padding-top: 35px;
+}
+
+.grabado-ceremonia {
+    width: 65%;
+}
+
+.grabado-ceremonia img {
+    display: block;
+    width: 100%;
+    height: auto;
+}
+
+.texto-ceremonia {
+    width: 30%;
+}
+
+.texto-ceremonia .etiqueta-ceremonia {
+    font-size: 16px;
+    font-weight: bold;
+    color: #681D29;
+}
+
+.texto-ceremonia h3 {
+    font-family: "Cormorant Garamond", serif;
+    font-size: 42px;
+    font-style: italic;
+    color: #681D29;
+    margin: 15px 0;
+}
+
+.texto-ceremonia p {
+    font-size: 20px;
+    line-height: 30px;
+    color: #302522;
+}
+
+/* Significado final */
+
+.significado-origen {
+    display: flex;
+    align-items: center;
+    margin-top: 45px;
+}
+
+.sello-origen {
+    width: 85px;
+    height: 85px;
+    background-color: #681D29;
+    color: #F3ECE4;
+    font-family: "Noto Serif JP", serif;
+    font-size: 50px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.texto-significado {
+    margin-left: 25px;
+}
+
+.texto-significado h3 {
+    font-family: "Cormorant Garamond", serif;
+    font-size: 36px;
+    font-style: italic;
+    color: #681D29;
+    margin: 0;
+}
+
+.texto-significado p {
+    font-size: 20px;
+    color: #302522;
+    margin: 8px 0 0;
+}
+
+.imagen-agricultura:hover,
+.grabado-ceremonia img:hover {
+    transform: scale(1.03);
+}
+
+.imagen-agricultura,
+.grabado-ceremonia img {
+    transition: transform 0.5s;
+}
+
+.concepto-origen:hover span {
+    color: #B18B50;
+}
+
+/* =================================
+HISTORIA - 02 EVOLUCIÓN HISTÓRICA
+================================= */
+
+.evolucion-historia {
+    background-color: #681D29;
+    padding: 80px 0;
+    color: #F3ECE4;
+}
+
+.contenedor-evolucion {
+    width: 1200px;
+    margin: 0 auto;
+}
+
+.encabezado-evolucion {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.encabezado-evolucion p {
+    font-size: 18px;
+    font-weight: 600;
+    color: #C9AB83;
+}
+
+.linea-evolucion {
+    width: 65%;
+    height: 1px;
+    background-color: #C9AB83;
+}
+
+.titulo-evolucion {
+    position: relative;
+    padding: 35px 0 45px;
+}
+
+.titulo-evolucion h2 {
+    position: relative;
+    font-family: "Cormorant Garamond", serif;
+    font-size: 55px;
+    line-height: 60px;
+    font-weight: 600;
+    margin: 0;
+}
+
+.titulo-evolucion h2 span {
+    color: #C9AB83;
+    font-size: 55px;
+    font-style: italic;
+}
+
+.titulo-evolucion p {
+    position: relative;
+    font-family: "Cormorant Garamond", serif;
+    font-size: 28px;
+    font-style: italic;
+    margin-top: 20px;
+}
+
+.kanji-evolucion {
+    position: absolute;
+    right: 20px;
+    top: 0;
+    font-family: 'Noto Serif JP', serif;
+    font-size: 210px;
+    color: rgba(243, 236, 228, 0.07);
+}
+
+/* FAROLES */
+
+.evolucion-historia input[type="radio"] {
+    position: absolute;
+    opacity: 0;
+}
+
+.faroles-evolucion {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 30px 40px;
+}
+
+.opcion-farol {
+    width: 24%;
+    text-align: center;
+    cursor: pointer;
+}
+
+.farol {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 200px;
+    height: 300px;
+    margin: 0 auto;
+    background-image: url("img/historia-farol-apagado.png");
+    background-size: 100% 100%;
+    background-repeat: no-repeat;
+    transition: transform 0.5s;
+    transform-origin: top center;
+}
+
+.farol span {
+    font-family: 'Noto Serif JP', serif;
+    font-size: 65px;
+    color: #F3ECE4;
+}
+
+.farol-antiguedad {
+    width: 220px;
+    height: 330px;
+}
+
+.nombre-periodo {
+    display: block;
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 28px;
+    font-weight: 600;
+    margin-top: 10px;
+}
+
+.numero-periodo {
+    display: block;
+    font-size: 16px;
+    color: #C9AB83;
+    margin-top: 8px;
+}
+
+.division-evolucion {
+    width: 100%;
+    height: 1px;
+    background-color: #C9AB83;
+}
+
+/* ILUMINACIÓN DE LOS FAROLES */
+
+.opcion-farol:hover .farol {
+    background-image: url("img/historia-farol-encendido.png");
+}
+
+.opcion-farol:hover .farol span {
+    color: #681D29;
+}
+
+.opcion-farol:hover .nombre-periodo {
+    color: #F4A640;
+}
+
+.opcion-farol:hover .numero-periodo {
+    color: #F4A640;
+}
+
+/* CONTENIDO DE LOS PERÍODOS HISTÓRICOS */
+
+.contenido-evolucion {
+    padding: 30px 0 20px;
+}
+
+.periodo-historia {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 20px 0;
+}
+
+.imagen-periodo {
+    width: 35%;
+}
+
+.imagen-periodo img {
+    display: block;
+    width: 100%;
+    height: auto;
+    border: 2px solid #C9AB83;
+    padding: 5px;
+}
+
+.imagen-periodo p {
+    font-size: 16px;
+    color: #C9AB83;
+    margin-top: 12px;
+}
+
+.texto-periodo {
+    width: 55%;
+}
+
+.texto-periodo .etiqueta-periodo {
+    font-size: 16px;
+    color: #C9AB83;
+    font-weight: 600;
+}
+
+.texto-periodo .fecha-periodo {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 48px;
+    font-style: italic;
+    color: #F4A640;
+    margin: 20px 0;
+}
+
+.texto-periodo h3 {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 58px;
+    line-height: 62px;
+    font-weight: 600;
+    color: #F3ECE4;
+    margin: 0;
+}
+
+.linea-periodo {
+    width: 65px;
+    height: 2px;
+    background-color: #C9AB83;
+    margin: 25px 0;
+}
+
+.texto-periodo p {
+    font-size: 22px;
+    line-height: 34px;
+    color: #F3ECE4;
+}
+
+.opcion-farol {
+    text-decoration: none;
+    color: #F3ECE4;
+}
+
+.periodo-historia {
+    display: none;
+}
+
+#antiguedad:checked~.contenido-evolucion #periodo-antiguedad,
+#heian:checked~.contenido-evolucion #periodo-heian,
+#edo:checked~.contenido-evolucion #periodo-edo,
+#actualidad:checked~.contenido-evolucion #periodo-actualidad {
+    display: flex;
+}
+
+#antiguedad:checked~.faroles-evolucion .farol-antiguedad,
+#heian:checked~.faroles-evolucion .farol-heian,
+#edo:checked~.faroles-evolucion .farol-edo,
+#actualidad:checked~.faroles-evolucion .farol-actualidad {
+    background-image: url("img/historia-farol-encendido.png");
+}
+
+#antiguedad:checked~.faroles-evolucion .farol-antiguedad span,
+#heian:checked~.faroles-evolucion .farol-heian span,
+#edo:checked~.faroles-evolucion .farol-edo span,
+#actualidad:checked~.faroles-evolucion .farol-actualidad span {
+    color: #681D29;
+}
+
+.opcion-farol:hover .farol {
+    background-image: url("img/historia-farol-encendido.png");
+    transform: scale(1.06) rotate(3deg);
+}
+
+/* 03 - CREENCIAS Y ESPIRITUALIDAD */
+
+.contenedor-creencias {
+    width: 1200px;
+    margin: 0 auto;
+}
+
+.encabezado-creencias {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.encabezado-creencias p {
+    font-size: 18px;
+    font-weight: 600;
+    color: #681D29;
+}
+
+.linea-creencias {
+    width: 60%;
+    height: 1px;
+    background-color: #C9AB83;
+}
+
+.creencias-historia {
+    background-color: #F3ECE4;
+    padding: 80px 0;
+}
+
+.presentacion-creencias {
+    padding: 45px 0 50px;
+}
+
+.titulo-creencias {
+    position: relative;
+}
+
+.titulo-creencias h2 {
+    font-family: "Cormorant Garamond", serif;
+    font-size: 55px;
+    line-height: 60px;
+    font-weight: 600;
+    color: #302522;
+    margin: 0;
+}
+
+.titulo-creencias h2 span {
+    font-size: 55px;
+    font-style: italic;
+    color: #681D29;
+}
+
+.titulo-creencias p {
+    font-family: "Cormorant Garamond", serif;
+    font-size: 28px;
+    font-style: italic;
+    color: #806C50;
+}
+
+.fotografia-creencias {
+    position: relative;
+}
+
+.fotografia-creencias img {
+    display: block;
+    width: 1188px;
+    height: 500px;
+    object-fit: cover;
+    object-position: center;
+    border: 1px solid #C9AB83;
+    padding: 5px;
+}
+
+.fotografia-creencias p {
+    font-size: 16px;
+    color: #806C50;
+    text-align: right;
+}
+
+.tarjetas-creencias {
+    display: flex;
+    justify-content: space-between;
+    width: 1200px;
+    margin: 25px auto;
+}
+
+.tarjeta-creencia {
+    display: block;
+    width: 350px;
+    padding: 20px;
+    background-color: #E8DCC8;
+    color: #302522;
+}
+
+.tarjeta-creencia span {
+    display: block;
+    font-family: 'Noto Serif JP', serif;
+    font-size: 42px;
+    font-weight: 600;
+    color: #681D29;
+    margin-bottom: 10px;
+}
+
+.texto-creencia {
+    padding: 0;
+    border: none;
+}
+
+.linea-tarjeta {
+    width: 45px;
+    height: 2px;
+    background-color: #C9AB83;
+    margin: 15px 0;
+}
+
+.torii-creencias {
+    position: absolute;
+    right: 0;
+    top: 0;
+    width: 450px;
+    height: auto;
+    opacity: 0.15;
+}
+
+/* MIKOSHI */
+
+.mikoshi-creencias {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    width: 1200px;
+    margin: 20px auto 0;
+    border-top: 1px solid #C9AB83;
+    padding-top: 20px;
+    padding-bottom: 80px;
+}
+
+.texto-mikoshi {
+    width: 600px;
+}
+
+.imagen-mikoshi {
+    width: 528px;
+    background-color: #681D29;
+    padding: 12px;
+}
+
+.texto-mikoshi .etiqueta-mikoshi {
+    font-size: 18px;
+    font-weight: 600;
+    color: #681D29;
+}
+
+.texto-mikoshi h3 {
+    font-family: "Cormorant Garamond", serif;
+    font-size: 36px;
+    font-style: italic;
+    font-weight: 600;
+    color: #681D29;
+    margin: 15px 0;
+}
+
+.texto-mikoshi p {
+    font-size: 22px;
+    line-height: 32px;
+    color: #302522;
+}
+
+
+.linea-mikoshi {
+    width: 65px;
+    height: 2px;
+    background-color: #C9AB83;
+    margin: 15px 0;
+}
+
+
+
+.imagen-mikoshi img {
+    display: block;
+    width: 100%;
+    height: auto;
+}
+
+/* 04 - SIMBOLOGÍA */
+
+.simbologia-historia {
+    background-color: #302522;
+    color: #F3ECE4;
+    padding: 80px 0;
+}
+
+.contenedor-simbologia {
+    width: 1200px;
+    margin: 0 auto;
+}
+
+.encabezado-simbologia {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.encabezado-simbologia p {
+    font-size: 18px;
+    color: #C9AB83;
+    font-weight: 600;
+}
+
+.linea-simbologia {
+    width: 75%;
+    height: 1px;
+    background-color: #C9AB83;
+}
+
+.titulo-simbologia {
+    padding: 20px 0 25px;
+}
+
+.titulo-simbologia h2 {
+    font-family: "Cormorant Garamond", serif;
+    font-size: 55px;
+    line-height: 60px;
+    font-weight: 600;
+    margin: 0;
+}
+
+.titulo-simbologia h2 span {
+    font-size: 55px;
+    font-style: italic;
+    color: #C9AB83;
+}
+
+.titulo-simbologia p {
+    font-size: 28px;
+    font-style: italic;
+    color: #C9AB83;
+}
+
+.ficha-simbolo {
+    display: none;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.ficha-simbolo img {
+    display: block;
+    width: 450px;
+    height: auto;
+    border: 1px solid #C9AB83;
+    padding: 5px;
+}
+
+.texto-simbolo {
+    width: 650px;
+}
+
+.texto-simbolo span {
+    font-family: 'Noto Serif JP', serif;
+    font-size: 65px;
+    color: #F4A640;
+}
+
+.texto-simbolo h3 {
+    font-family: "Cormorant Garamond", serif;
+    font-size: 48px;
+    font-weight: 600;
+    margin: 15px 0;
+}
+
+.linea-simbolo {
+    width: 65px;
+    height: 2px;
+    background-color: #C9AB83;
+    margin: 20px 0;
+}
+
+.texto-simbolo p {
+    font-size: 24px;
+    line-height: 34px;
+}
+
+.botones-simbologia {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    margin-top: 30px;
+}
+
+.botones-simbologia label {
+    display: block;
+    width: 32%;
+    border: 1px solid #C9AB83;
+    padding: 8px 0;
+    margin-bottom: 8px;
+    text-align: center;
+    color: #F3ECE4;
+    font-size: 22px;
+    cursor: pointer;
+}
+
+.botones-simbologia span {
+    display: block;
+    font-family: 'Noto Serif JP', serif;
+    font-size: 32px;
+    color: #F4A640;
+    margin-bottom: 10px;
+}
+
+.botones-simbologia label:hover {
+    background-color: #681D29;
+    border-color: #F4A640;
+}
+
+.flechas-simbolo {
+    display: flex;
+    align-items: center;
+    margin-top: 30px;
+}
+
+.flechas-simbolo label {
+    display: block;
+    width: 45px;
+    height: 45px;
+    border: 1px solid #C9AB83;
+    border-radius: 50%;
+    text-align: center;
+    line-height: 40px;
+    font-size: 35px;
+    color: #F3ECE4;
+    cursor: pointer;
+}
+
+.flechas-simbolo p {
+    font-size: 20px;
+    color: #F4A640;
+    margin: 0 20px;
+}
+
+.flechas-simbolo label:hover {
+    background-color: #681D29;
+    border-color: #F4A640;
+}
+
+/* CAMBIO DE OBJETOS DE SIMBOLOGÍA */
+
+.simbologia-historia input[type="radio"] {
+    position: absolute;
+    opacity: 0;
+}
+
+#seleccion-mikoshi:checked~.galeria-simbologia #simbolo-mikoshi,
+#seleccion-dashi:checked~.galeria-simbologia #simbolo-dashi,
+#seleccion-chochin:checked~.galeria-simbologia #simbolo-chochin,
+#seleccion-happi:checked~.galeria-simbologia #simbolo-happi,
+#seleccion-taiko:checked~.galeria-simbologia #simbolo-taiko,
+#seleccion-kitsune:checked~.galeria-simbologia #simbolo-kitsune {
+    display: flex;
+}
+
+/* 05 - RITUALES */
+
+.rituales-historia {
+    background-color: #E6D8C2;
+    padding: 80px 0;
+}
+
+.contenedor-rituales {
+    width: 1200px;
+    margin: auto;
+}
+
+.encabezado-rituales {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.encabezado-rituales p {
+    color: #681D29;
+    font-size: 16px;
+    font-weight: 600;
+}
+
+.linea-rituales {
+    width: 75%;
+    height: 1px;
+    background-color: #C9AB83;
+}
+
+.titulo-rituales {
+    position: relative;
+    margin-top: 20px;
+    margin-bottom: 25px;
+}
+
+.titulo-rituales h2 {
+    position: relative;
+    font-family: "Cormorant Garamond", serif;
+    font-size: 85px;
+    font-weight: 500;
+    color: #302522;
+    margin: 0;
+}
+
+.titulo-rituales h2 em {
+    color: #681D29;
+}
+
+.titulo-rituales p {
+    position: relative;
+    font-size: 20px;
+    color: #302522;
+    margin-top: 20px;
+}
+
+.kanji-rituales {
+    position: absolute;
+    right: 20px;
+    top: -30px;
+    font-family: "Noto Serif JP", serif;
+    font-size: 200px;
+    color: #681D29;
+    opacity: 0.08;
+}
+
+.entrada-rituales {
+    position: relative;
+    width: 1100px;
+    height: 740px;
+    margin: auto;
+}
+
+.torii-rituales {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 1100px;
+    height: 740px;
+    pointer-events: none;
+}
+
+.interior-torii {
+    position: absolute;
+    top: 275px;
+    left: 200px;
+    width: 700px;
+}
+
+.fotografia-entrada-rituales {
+    position: relative;
+    width: 100%;
+    height: 290px;
+    overflow: hidden;
+}
+
+.fotografia-entrada-rituales img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+    transition: transform 0.8s;
+}
+
+.entrada-rituales:hover .fotografia-entrada-rituales img {
+    transform: scale(1.08);
+}
+
+.introduccion-rituales span {
+    color: #C9AB83;
+    font-size: 16px;
+    font-weight: 600;
+}
+
+.introduccion-rituales {
+    width: 100%;
+    height: 140px;
+    margin: 0;
+    background-color: #681D29;
+    padding: 12px 45px;
+    box-sizing: border-box;
+    text-align: center;
+}
+
+.introduccion-rituales h3 {
+    font-family: "Cormorant Garamond", serif;
+    font-size: 38px;
+    font-style: italic;
+    font-weight: 500;
+    color: #F3ECE4;
+    margin: 4px 0;
+}
+
+.introduccion-rituales p {
+    font-size: 17px;
+    line-height: 20px;
+    color: #F3ECE4;
+    margin: 0;
+}
+
+/* PREPARACION Y PURIFICACION */
+
+.etapas-rituales {
+    margin-top: 40px;
+}
+
+.encabezado-etapas {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin-bottom: 50px;
+}
+
+.encabezado-etapas p {
+    font-size: 16px;
+    font-weight: 600;
+    color: #681D29;
+}
+
+.linea-etapa {
+    width: 100px;
+    height: 2px;
+    background-color: #C9AB83;
+    transition: width 0.7s;
+}
+
+.etapa-ritual {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin-bottom: 80px;
+}
+
+.texto-etapa {
+    width: 430px;
+    padding: 20px;
+}
+
+.texto-etapa h3 {
+    font-family: "Cormorant Garamond", serif;
+    font-size: 65px;
+    font-style: italic;
+    font-weight: 500;
+    color: #681D29;
+    margin: 15px 0;
+}
+
+.texto-etapa p {
+    font-size: 20px;
+    line-height: 30px;
+    color: #302522;
+    margin-top: 25px;
+}
+
+.imagen-etapa {
+    width: 650px;
+    padding: 6px;
+    border: 1px solid #C9AB83;
+    overflow: hidden;
+}
+
+.imagen-etapa img {
+    width: 100%;
+    display: block;
+}
+
+
+.numero-etapa {
+    font-size: 35px;
+    color: #A68553;
+    position: relative;
+    left: 0;
+    transition: left 0.7s;
+}
+
+.etapa-ritual:hover .linea-etapa {
+    width: 250px;
+}
+
+.etapa-ritual:hover .numero-etapa {
+    left: 20px;
+}
+
+/* 03 - PROCESION */
+
+.encabezado-procesion {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.encabezado-procesion span {
+    font-size: 30px;
+    color: #A68553;
+}
+
+.encabezado-procesion p {
+    font-size: 16px;
+    color: #681D29;
+}
+
+.linea-procesion {
+    width: 80%;
+    height: 1px;
+    background-color: #C9AB83;
+}
+
+.titulo-procesion {
+    position: relative;
+    margin-top: 30px;
+    margin-bottom: 45px;
+}
+
+.titulo-procesion h3 {
+    position: relative;
+    font-family: "Cormorant Garamond", serif;
+    font-size: 85px;
+    font-weight: 500;
+    color: #302522;
+    margin: 0;
+}
+
+.titulo-procesion h3 em {
+    color: #681D29;
+}
+
+.kanji-procesion {
+    position: absolute;
+    right: 0;
+    top: -20px;
+    font-family: "Noto Serif JP", serif;
+    font-size: 220px;
+    color: #681D29;
+    opacity: 0.08;
+}
+
+/* 03 - PROCESION */
+
+.procesion-rituales {
+    width: 100%;
+    margin-top: 40px;
+    margin-bottom: 0;
+}
+
+.encabezado-procesion {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.encabezado-procesion p {
+    font-size: 16px;
+    color: #681D29;
+}
+
+.linea-procesion {
+    width: 80%;
+    height: 1px;
+    background-color: #C9AB83;
+}
+
+.titulo-procesion {
+    position: relative;
+    margin-top: 25px;
+    margin-bottom: 45px;
+}
+
+.titulo-procesion h3 {
+    position: relative;
+    font-family: "Cormorant Garamond", serif;
+    font-size: 85px;
+    font-weight: 500;
+    color: #302522;
+    margin: 0;
+}
+
+.titulo-procesion h3 em {
+    color: #681D29;
+}
+
+.kanji-procesion {
+    position: absolute;
+    right: 0;
+    top: -20px;
+    font-family: "Noto Serif JP", serif;
+    font-size: 220px;
+    color: #681D29;
+    opacity: 0.08;
+}
+
+.composicion-procesion {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    width: 100%;
+}
+
+.principal-procesion {
+    width: 740px;
+}
+
+.principal-procesion img {
+    width: 100%;
+    height: 920px;
+    object-fit: cover;
+    display: block;
+}
+
+.principal-procesion p {
+    width: 100%;
+    background-color: #681D29;
+    color: #F3ECE4;
+    font-size: 16px;
+    padding: 7px 15px;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+.lateral-procesion {
+    width: 430px;
+}
+
+.texto-procesion {
+    position: relative;
+    background-color: #681D29;
+    padding: 25px;
+    margin-bottom: 25px;
+}
+
+.texto-procesion span {
+    font-family: "Noto Serif JP", serif;
+    font-size: 40px;
+    color: #C9AB83;
+}
+
+.texto-procesion p {
+    font-size: 20px;
+    line-height: 28px;
+    color: #F3ECE4;
+    margin: 10px 0 0;
+}
+
+.detalle-procesion img {
+    width: 100%;
+    display: block;
+    padding: 6px;
+    border: 1px solid #C9AB83;
+    box-sizing: border-box;
+}
+
+.detalle-procesion p {
+    font-size: 16px;
+    color: #681D29;
+    margin-top: 10px;
+}
+
+/* 06 - LEGADO CULTURAL */
+
+.legado-historia {
+    background-color: #F3ECE4;
+    padding: 80px 0;
+}
+
+.contenedor-legado {
+    width: 1200px;
+    margin: 0 auto;
+}
+
+.encabezado-legado {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.encabezado-legado p {
+    font-size: 16px;
+    color: #681D29;
+}
+
+.linea-legado {
+    width: 75%;
+    height: 1px;
+    background-color: #C9AB83;
+}
+
+.titulo-legado {
+    position: relative;
+    margin-top: 20px;
+    margin-bottom: 25px;
+}
+
+.titulo-legado h2 {
+    position: relative;
+    font-family: "Cormorant Garamond", serif;
+    font-size: 85px;
+    font-weight: 500;
+    color: #302522;
+    margin: 0;
+}
+
+.titulo-legado h2 em {
+    color: #681D29;
+}
+
+.titulo-legado p {
+    position: relative;
+    font-size: 22px;
+    color: #302522;
+    margin-top: 20px;
+}
+
+.kanji-legado {
+    position: absolute;
+    right: 0;
+    top: -20px;
+    font-family: "Noto Serif JP", serif;
+    font-size: 220px;
+    color: #681D29;
+    opacity: 0.08;
+}
+
+.biombo-legado {
+    display: flex;
+    width: 100%;
+    border: 3px solid #A68553;
+    box-sizing: border-box;
+}
+
+.panel-legado {
+    width: 25%;
+    border-right: 3px solid #A68553;
+    box-sizing: border-box;
+}
+
+.panel-legado:last-child {
+    border-right: 0;
+}
+
+.imagenes-legado {
+    position: relative;
+    width: 100%;
+    height: 750px;
+    overflow: hidden;
+}
+
+.imagen-legado {
+    display: block;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.imagen-alternativa-legado {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    opacity: 0;
+    transition: opacity 0.8s;
+}
+
+.nombre-legado {
+    background-color: #302522;
+    text-align: center;
+    padding: 20px 0;
+}
+
+.nombre-bordo {
+    background-color: #681D29;
+}
+
+.nombre-legado span {
+    font-family: "Noto Serif JP", serif;
+    font-size: 32px;
+    color: #C9AB83;
+}
+
+.nombre-legado h3 {
+    font-family: "Cormorant Garamond", serif;
+    font-size: 26px;
+    font-weight: 500;
+    color: #F3ECE4;
+    margin: 10px 0 0;
+}
+
+
+.panel-legado:hover .imagen-alternativa-legado {
+    opacity: 1;
+}
+
+/* CIERRE DE HISTORIA */
+
+.cierre-historia {
+    background-color: #681D29;
+    padding: 90px 0;
+    text-align: center;
+}
+
+.contenedor-cierre-historia {
+    width: 1200px;
+    margin: 0 auto;
+}
+
+.contenedor-cierre-historia span {
+    font-family: "Noto Serif JP", serif;
+    font-size: 24px;
+    color: #C9AB83;
+}
+
+.contenedor-cierre-historia h2 {
+    font-family: "Cormorant Garamond", serif;
+    font-size: 75px;
+    font-weight: 500;
+    color: #F3ECE4;
+    margin: 25px 0;
+}
+
+.contenedor-cierre-historia h2 em {
+    color: #C9AB83;
+}
+
+.contenedor-cierre-historia p {
+    font-size: 22px;
+    color: #F3ECE4;
+    margin-bottom: 35px;
+}
+
+.contenedor-cierre-historia a {
+    display: inline-block;
+    border: 1px solid #C9AB83;
+    padding: 15px 30px;
+    color: #F3ECE4;
+    font-size: 20px;
+    text-decoration: none;
+    transition: 0.5s;
+}
+
+.contenedor-cierre-historia a:hover {
+    background-color: #C9AB83;
+    color: #681D29;
+}
+
+/* ========================================
+   FOOTER HISTORIA
+======================================== */
+
+.footer-historia {
+    background-color: #E8DCC8;
+    border-top: 3px solid #681D29;
+    padding: 30px 0 20px;
+    color: #302522;
+}
+
+.footer-inferior {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border-top: 1px solid #806C50;
+    margin-top: 45px;
+    padding-top: 20px;
+}
+
+.footer-inferior p,
+.footer-inferior a {
+    font-size: 16px;
+    color: #F3ECE4;
+    text-decoration: none;
+}
+
+.contenedor-footer-historia {
+    width: 1200px;
+    margin: 0 auto;
+}
+
+.contenido-footer-historia {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.contenido-footer {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+}
+
+/* INFORMACIÓN */
+
+.informacion-footer-historia {
+    width: 60%;
+}
+
+.informacion-footer-historia span {
+    font-family: "Noto Serif JP", serif;
+    font-size: 30px;
+    color: #681D29;
+}
+
+.informacion-footer-historia h2 {
+    font-family: "Cormorant Garamond", serif;
+    font-size: 34px;
+    color: #302522;
+    margin: 10px 0;
+}
+
+.linea-footer-historia {
+    width: 380px;
+    height: 1px;
+    background-color: #C9AB83;
+    margin: 15px 0;
+}
+
+.informacion-footer-historia p {
+    font-size: 16px;
+    letter-spacing: 2px;
+    color: #681D29;
+}
+
+/* ENLACES */
+
+.enlaces-footer-historia {
+    display: flex;
+    margin-top: 15px;
+}
+
+.enlaces-footer-historia a {
+    font-size: 20px;
+    color: #681D29;
+    text-decoration: none;
+    margin-right: 35px;
+    transition: color 0.3s;
+}
+
+.enlaces-footer-historia a:hover {
+    color: #963B45;
+}
+
+/* DECORACIÓN DEL FOOTER */
+
+.decoracion-footer-historia {
+    position: relative;
+    width: 40%;
+    height: 220px;
+    overflow: hidden;
+}
+
+.circulo-footer-historia {
+    position: absolute;
+    width: 190px;
+    height: 190px;
+    border-radius: 50%;
+    background-color: #C9AB83;
+    opacity: 0.35;
+    top: 10px;
+    right: 80px;
+}
+
+.kanji-footer-historia {
+    position: absolute;
+    font-family: "Noto Serif JP", serif;
+    font-size: 150px;
+    color: #681D29;
+    opacity: 0.12;
+    top: 0;
+    right: 95px;
+}
+
+/* SELLO JAPONÉS */
+
+.sello-footer-historia {
+    position: absolute;
+    width: 95px;
+    height: 95px;
+    background-color: #681D29;
+    border: 4px double #E8DCC8;
+    top: 55px;
+    right: 125px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    transform: rotate(-7deg);
+    transition: transform 0.3s;
+}
+
+.sello-footer-historia span {
+    font-family: "Noto Serif JP", serif;
+    font-size: 55px;
+    color: #F3ECE4;
+}
+
+.sello-footer-historia:hover {
+    transform: rotate(0deg);
+}
+
+/* ONDAS JAPONESAS */
+
+.ondas-footer-historia {
+    position: absolute;
+    width: 250px;
+    bottom: -90px;
+    right: 0;
+    opacity: 0.25;
+}
+
+/* INFORMACIÓN ACADÉMICA */
+
+.inferior-footer-historia {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border-top: 1px solid #C9AB83;
+    padding-top: 15px;
+    margin-top: 10px;
+}
+
+.inferior-footer-historia p {
+    font-size: 18px;
+    color: #302522;
+    margin: 5px 0;
+}
+
+.inferior-footer-historia p:last-child {
+    font-size: 16px;
+    color: #681D29;
+}
+
+.inferior-footer-historia a {
+    font-size: 18px;
+    color: #681D29;
+    text-decoration: none;
+    transition: color 0.3s;
+}
+
+.inferior-footer-historia a:hover {
+    color: #963B45;
+}
+
+/* ===================================
+PÁGINA FESTIVALES
+00 - PORTADA
+=================================== */
+
+
+.contenedor-festivales {
+    width: 1200px;
+    margin: 0 auto;
+}
+
+.ruta-festivales {
+    font-family: 'Noto Serif JP', serif;
+    font-size: 16px;
+    font-weight: 600;
+    color: #681D29;
+    border-bottom: 1px solid #C9AB83;
+    padding-bottom: 20px;
+    margin: 0;
+}
+
+.portada-festivales {
+    background-color: #F3ECE4;
+    padding: 35px 0 30px;
+}
+
+/* Composición principal */
+
+.composicion-festivales {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 25px 0;
+}
+
+.texto-portada-festivales {
+    width: 620px;
+}
+
+.texto-portada-festivales h1 {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 85px;
+    font-weight: 600;
+    line-height: 0.95;
+    color: #302522;
+    margin: 0;
+}
+
+.texto-portada-festivales h1 span {
+    display: block;
+    font-style: italic;
+    color: #681D29;
+}
+
+.linea-portada-festivales {
+    width: 100px;
+    height: 2px;
+    background-color: #C9AB83;
+    margin: 30px 0;
+}
+
+.texto-portada-festivales p {
+    font-family: 'Noto Serif JP', serif;
+    font-size: 17px;
+    line-height: 1.8;
+    color: #302522;
+    width: 490px;
+    margin-bottom: 35px;
+}
+
+.boton-portada-festivales {
+    display: inline-block;
+    background-color: #681D29;
+    color: #F3ECE4;
+    border: 1px solid #C9AB83;
+    border-radius: 30px;
+    padding: 15px 30px;
+    font-size: 16px;
+    text-decoration: none;
+    transition: background-color 0.4s;
+}
+
+.boton-portada-festivales:hover {
+    background-color: #963B45;
+}
+
+/* ===================================
+   01 - GION MATSURI
+   PRESENTACIÓN
+=================================== */
+
+.presentacion-gion {
+    background-color: #E8DCC8;
+    padding: 60px 0;
+}
+
+/* Encabezado compartido */
+
+.encabezado-festival {
+    display: flex;
+    justify-content: space-between;
+    border-bottom: 1px solid #C9AB83;
+    padding-bottom: 20px;
+}
+
+.encabezado-festival p {
+    font-family: 'Noto Serif JP', serif;
+    font-size: 16px;
+    color: #681D29;
+    margin: 0;
+}
+
+/* Composición principal */
+
+.composicion-gion {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 45px 0;
+}
+
+.texto-gion {
+    width: 600px;
+}
+
+/* Kanji decorativo */
+
+.grafica-kanji-gion {
+    position: relative;
+    width: 400px;
+    height: 170px;
+}
+
+.circulo-gion {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 170px;
+    height: 170px;
+    border-radius: 50%;
+    background-color: #D9C6A9;
+}
+
+.grafica-kanji-gion span {
+    position: absolute;
+    top: 20px;
+    left: 20px;
+    font-family: 'Noto Serif JP', serif;
+    font-size: 100px;
+    font-weight: 700;
+    color: #681D29;
+}
+
+/* Textos */
+
+.texto-gion h2 {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 85px;
+    font-weight: 600;
+    color: #302522;
+    margin: 20px 0 0;
+}
+
+.texto-gion h3 {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 42px;
+    font-weight: 500;
+    font-style: italic;
+    color: #681D29;
+    margin: 10px 0;
+}
+
+.linea-gion {
+    width: 100px;
+    height: 2px;
+    background-color: #C9AB83;
+    margin: 30px 0;
+}
+
+.texto-gion p {
+    font-family: 'Noto Serif JP', serif;
+    font-size: 17px;
+    line-height: 1.8;
+    color: #302522;
+    width: 510px;
+}
+
+/* Fotografía */
+
+.fotografia-gion {
+    width: 450px;
+    margin: 0;
+}
+
+.marco-fotografia-gion {
+    background-color: #681D29;
+    padding: 12px;
+    border: 1px solid #C9AB83;
+}
+
+.marco-fotografia-gion img {
+    display: block;
+    width: 100%;
+    border: 1px solid #C9AB83;
+}
+
+.fotografia-gion figcaption {
+    font-family: 'Noto Serif JP', serif;
+    font-size: 16px;
+    font-weight: 600;
+    color: #681D29;
+    text-align: right;
+    margin-top: 15px;
+}
+
+/* Datos de los festivales */
+
+.datos-festival {
+    display: flex;
+    justify-content: space-between;
+    border-top: 1px solid #C9AB83;
+    border-bottom: 1px solid #C9AB83;
+    padding: 25px 0;
+}
+
+.dato-festival {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 33%;
+}
+
+.dato-festival+.dato-festival {
+    border-left: 1px solid #C9AB83;
+}
+
+.kanji-dato {
+    font-family: 'Noto Serif JP', serif;
+    font-size: 50px;
+    color: #681D29;
+    margin-right: 25px;
+}
+
+.dato-festival p {
+    font-family: 'Noto Serif JP', serif;
+    font-size: 16px;
+    color: #681D29;
+    margin: 0 0 5px;
+}
+
+.dato-festival h4 {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 32px;
+    font-weight: 600;
+    color: #302522;
+    margin: 0;
+}
+
+/* Composición vectorial */
+
+.grafica-portada-festivales {
+    width: 520px;
+    height: 510px;
+    position: relative;
+}
+
+.circulo-festivales {
+    position: absolute;
+    top: 45px;
+    left: 65px;
+    width: 390px;
+    height: 390px;
+    border-radius: 50%;
+    background-color: #681D29;
+    border: 3px solid #C9AB83;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+}
+
+.circulo-festivales span {
+    font-family: 'Noto Serif JP', serif;
+    font-size: 155px;
+    font-weight: 700;
+    color: #F3ECE4;
+    line-height: 1;
+}
+
+.circulo-festivales span:last-child {
+    font-size: 95px;
+}
+
+.faroles-portada-festivales {
+    position: absolute;
+    top: -35px;
+    left: -30px;
+    width: 580px;
+}
+
+.sello-portada-festivales {
+    position: absolute;
+    bottom: 65px;
+    right: 35px;
+    width: 75px;
+    height: 75px;
+    background-color: #963B45;
+    border: 2px solid #C9AB83;
+    color: #F3ECE4;
+    font-family: 'Noto Serif JP', serif;
+    font-size: 45px;
+    text-align: center;
+    line-height: 75px;
+}
+
+/* Índice de los seis festivales */
+
+.indice-festivales {
+    display: flex;
+    justify-content: space-between;
+    border-top: 1px solid #C9AB83;
+    border-bottom: 1px solid #C9AB83;
+    padding: 25px 0;
+}
+
+.indice-festivales a {
+    width: 16%;
+    text-align: center;
+    text-decoration: none;
+    color: #302522;
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 24px;
+    font-weight: 600;
+}
+
+.indice-festivales a span {
+    display: block;
+}
+
+.indice-festivales .kanji-indice {
+    font-family: 'Noto Serif JP', serif;
+    font-size: 42px;
+    color: #681D29;
+}
+
+.indice-festivales .numero-indice {
+    font-size: 16px;
+    color: #681D29;
+    margin: 8px 0;
+}
+
+.indice-festivales a:hover {
+    background-color: #E8DCC8;
+    color: #681D29;
+}
+
+/* ===================================
+   GION - MOMENTOS DEL FESTIVAL
+=================================== */
+
+.momentos-gion {
+    background-color: #681D29;
+    padding-top: 60px;
+    color: #F3ECE4;
+}
+
+/* Encabezado */
+
+.etiqueta-momentos-gion {
+    font-family: 'Noto Serif JP', serif;
+    font-size: 16px;
+    color: #C9AB83;
+    border-bottom: 1px solid #C9AB83;
+    padding-bottom: 20px;
+    margin: 0;
+}
+
+.encabezado-momentos-gion h2 {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 80px;
+    font-weight: 600;
+    line-height: 1;
+    margin: 35px 0 20px;
+}
+
+.encabezado-momentos-gion h2 span {
+    display: block;
+    color: #C9AB83;
+    font-style: italic;
+}
+
+.subtitulo-momentos-gion {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 27px;
+    font-style: italic;
+    color: #F3ECE4;
+}
+
+/* Composición principal */
+
+.composicion-momentos-gion {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 30px 0 60px;
+}
+
+/* Ilustración vectorial */
+
+.ilustracion-gion {
+    position: relative;
+    width: 570px;
+    height: 600px;
+    margin: 0;
+}
+
+.circulo-momentos-gion {
+    position: absolute;
+    width: 440px;
+    height: 440px;
+    top: 70px;
+    left: 65px;
+    border-radius: 50%;
+    background-color: #963B45;
+}
+
+.aro-momentos-gion {
+    position: absolute;
+    width: 460px;
+    height: 460px;
+    top: 60px;
+    left: 55px;
+    border: 1px dashed #C9AB83;
+    border-radius: 50%;
+}
+
+.carroza-gion {
+    position: absolute;
+    width: 570px;
+    top: 15px;
+    left: 0;
+}
+
+.faroles-momentos-gion {
+    position: absolute;
+    width: 570px;
+    top: -65px;
+    left: 0;
+}
+
+.ilustracion-gion figcaption {
+    position: absolute;
+    bottom: 0;
+    width: 100%;
+    text-align: center;
+    font-family: 'Noto Serif JP', serif;
+    font-size: 16px;
+    color: #C9AB83;
+}
+
+/* Actividades */
+
+.actividades-gion {
+    width: 500px;
+}
+
+.actividad-gion {
+    padding: 25px 0;
+    border-bottom: 1px solid #C9AB83;
+}
+
+.actividad-gion:last-child {
+    border-bottom: none;
+}
+
+.actividad-gion span {
+    font-family: 'Noto Serif JP', serif;
+    font-size: 18px;
+    color: #C9AB83;
+}
+
+.actividad-gion h3 {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 42px;
+    font-weight: 600;
+    color: #F3ECE4;
+    margin: 10px 0;
+}
+
+.actividad-gion p {
+    font-family: 'Noto Serif JP', serif;
+    font-size: 16px;
+    line-height: 1.8;
+    color: #F3ECE4;
+    margin: 0;
+}
+
+/* Franja ornamental inferior */
+
+.ornamento-momentos-gion {
+    height: 65px;
+    background-image: url("img/ornamento-seigaiha.png");
+    background-size: 520px auto;
+    background-position: center bottom;
+    background-repeat: repeat-x;
+}
+
+/* ===================================
+   GION - CONOCÉ EL DESTINO
+=================================== */
+
+.destino-gion {
+    background-color: #E8DCC8;
+    padding: 60px 0;
+}
+
+/* Encabezado del destino */
+
+.encabezado-destino {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 35px 0;
+}
+
+.encabezado-destino h2 {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 80px;
+    font-weight: 600;
+    line-height: 1;
+    color: #302522;
+    margin: 0;
+}
+
+.encabezado-destino h2 span {
+    display: block;
+    font-style: italic;
+    color: #681D29;
+}
+
+.sello-destino {
+    width: 200px;
+    height: 200px;
+    border-radius: 50%;
+    background-color: #D9C6A9;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.sello-destino span {
+    font-family: 'Noto Serif JP', serif;
+    font-size: 65px;
+    font-weight: 600;
+    color: #681D29;
+}
+
+/* Fotografía panorámica */
+
+.fotografia-destino {
+    margin: 0;
+}
+
+.fotografia-destino img {
+    display: block;
+    width: 100%;
+    border: 5px solid #681D29;
+    box-sizing: border-box;
+}
+
+.fotografia-destino figcaption {
+    font-family: 'Noto Serif JP', serif;
+    font-size: 16px;
+    font-weight: 600;
+    color: #681D29;
+    text-align: right;
+    margin-top: 15px;
+}
+
+/* Introducción */
+
+.introduccion-destino {
+    font-family: 'Noto Serif JP', serif;
+    font-size: 18px;
+    line-height: 1.8;
+    color: #302522;
+    width: 850px;
+    margin: 35px 0;
+}
+
+/* Lugares turísticos */
+
+.lugares-destino {
+    border-top: 1px solid #C9AB83;
+}
+
+.lugar-destino {
+    display: flex;
+    align-items: center;
+    border-bottom: 1px solid #C9AB83;
+    padding: 30px 0;
+}
+
+.simbolo-lugar {
+    width: 120px;
+    height: 120px;
+    background-color: #681D29;
+    border: 3px double #C9AB83;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-right: 40px;
+}
+
+.simbolo-lugar span {
+    font-family: 'Noto Serif JP', serif;
+    font-size: 65px;
+    color: #F3ECE4;
+}
+
+.texto-lugar {
+    width: 900px;
+}
+
+.numero-lugar {
+    font-family: 'Noto Serif JP', serif;
+    font-size: 16px;
+    color: #681D29;
+}
+
+.texto-lugar h3 {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 42px;
+    font-weight: 600;
+    color: #302522;
+    margin: 8px 0;
+}
+
+.texto-lugar p {
+    font-family: 'Noto Serif JP', serif;
+    font-size: 16px;
+    line-height: 1.8;
+    color: #302522;
+    margin: 0;
+}
+
+/* Separador ornamental */
+
+.separador-destino {
+    text-align: center;
+    margin-top: 35px;
+    color: #681D29;
+    font-size: 25px;
+}
+
+.separador-destino span {
+    display: inline-block;
+    padding: 0 20px;
+}
+
+/* ===================================
+   FESTIVALES - VIVÍ LA EXPERIENCIA
+=================================== */
+
+.experiencia-festival {
+    background-color: #302522;
+    padding: 70px 0 35px;
+    color: #F3ECE4;
+}
+
+/* Boleto turístico */
+
+.boleto-festival {
+    border: 3px double #C9AB83;
+    padding: 45px;
+}
+
+.etiqueta-boleto {
+    font-family: 'Noto Serif JP', serif;
+    font-size: 16px;
+    color: #C9AB83;
+    border-bottom: 1px solid #C9AB83;
+    padding-bottom: 20px;
+    margin: 0;
+}
+
+/* Encabezado */
+
+.encabezado-boleto {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 40px 0;
+}
+
+.titulo-boleto {
+    width: 750px;
+}
+
+.titulo-boleto h2 {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 80px;
+    font-weight: 600;
+    line-height: 1;
+    color: #F3ECE4;
+    margin: 0;
+}
+
+.titulo-boleto h2 span {
+    display: block;
+    color: #C9AB83;
+    font-style: italic;
+}
+
+.titulo-boleto p {
+    font-family: 'Noto Serif JP', serif;
+    font-size: 16px;
+    line-height: 1.8;
+    margin-top: 25px;
+}
+
+/* Sello japonés */
+
+.sello-boleto {
+    width: 210px;
+    height: 210px;
+    border: 5px double #C9AB83;
+    border-radius: 50%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    color: #C9AB83;
+}
+
+.sello-boleto span {
+    font-family: 'Noto Serif JP', serif;
+    font-size: 65px;
+    font-weight: 600;
+}
+
+.sello-boleto p {
+    font-size: 16px;
+    margin: 5px 0;
+}
+
+/* Información de la experiencia */
+
+.informacion-boleto {
+    display: flex;
+    align-items: center;
+    border-top: 1px dashed #C9AB83;
+    border-bottom: 1px dashed #C9AB83;
+    padding: 35px 0;
+}
+
+.precio-boleto {
+    width: 50%;
+}
+
+.precio-boleto p,
+.datos-boleto p {
+    font-family: 'Noto Serif JP', serif;
+    font-size: 16px;
+    color: #C9AB83;
+    margin: 0;
+}
+
+.precio-boleto h3 {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 85px;
+    font-weight: 600;
+    color: #F3ECE4;
+    margin: 5px 0;
+}
+
+.precio-boleto span {
+    font-size: 16px;
+    color: #C9AB83;
+}
+
+.datos-boleto {
+    width: 50%;
+    border-left: 1px solid #C9AB83;
+    padding-left: 50px;
+}
+
+.datos-boleto h3 {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 35px;
+    font-weight: 600;
+    color: #F3ECE4;
+    margin: 8px 0 20px;
+}
+
+/* Botón de vuelos */
+
+.viaje-boleto {
+    text-align: center;
+    padding-top: 30px;
+}
+
+.viaje-boleto p {
+    font-family: 'Noto Serif JP', serif;
+    font-size: 16px;
+    line-height: 1.8;
+}
+
+.boton-vuelos {
+    display: inline-block;
+    width: 360px;
+    height: 120px;
+    background-image: url("img/avion_festivales.png");
+    background-size: contain;
+    background-repeat: no-repeat;
+    background-position: center;
+    background-color: transparent;
+    border: none;
+    color: #F3ECE4;
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 18px;
+    font-weight: 600;
+    text-align: center;
+    line-height: 120px;
+    text-decoration: none;
+    padding: 0;
+    margin: 15px 0;
+    transition: transform 0.4s;
+}
+
+.boton-vuelos:hover {
+    background-color: transparent;
+    transform: translateX(10px);
+    color: #F3ECE4;
+}
+.viaje-boleto .aclaracion-boleto {
+    font-size: 16px;
+    color: #C9AB83;
+}
+
+/* Navegación al siguiente festival */
+
+.siguiente-festival {
+    text-align: right;
+    margin-top: 30px;
+}
+
+.siguiente-festival a {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 24px;
+    color: #C9AB83;
+    text-decoration: none;
+}
+
+.siguiente-festival a:hover {
+    color: #F3ECE4;
+}
+
+/* ===================================
+SELECCIÓN DE FESTIVALES
+=================================== */
+
+/* Ocultar todos los festivales */
+
+.festival-completo {
+    display: none;
+}
+
+/* Mostrar Gion al entrar a la página */
+
+#gion {
+    display: block;
+}
+
+/* Mostrar el festival seleccionado */
+
+.festival-completo:target {
+    display: block;
+}
+
+/* Ocultar Gion al seleccionar otro */
+
+.festival-completo:target ~ #gion {
+    display: none;
+}
+
+
+/* ===================================
+   02 - NEBUTA MATSURI
+=================================== */
+
+/* Textos */
+
+.texto-nebuta h3 {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 42px;
+    font-weight: 500;
+    font-style: italic;
+    color: #C9AB83;
+    margin: 15px 0;
+}
+.texto-nebuta p {
+    font-family: 'Noto Serif JP', serif;
+    font-size: 17px;
+    line-height: 1.8;
+    width: 550px;
+}
+
+/* Composición vectorial */
+
+.grafica-kanji-nebuta {
+    position: relative;
+    width: 550px;
+    height: 200px;
+}
+
+.llamas-nebuta {
+    position: absolute;
+    width: 230px;
+    top: 0;
+    right: 15px;
+}
+
+.grafica-kanji-nebuta span {
+    position: absolute;
+    top: 40px;
+    left: 0;
+    font-family: 'Noto Serif JP', serif;
+    font-size: 85px;
+    font-weight: 600;
+    color: #C9AB83;
+}
+
+/* Datos del festival */
+
+
+.dato-nebuta span {
+    font-family: 'Noto Serif JP', serif;
+    font-size: 50px;
+    color: #C9AB83;
+    margin-right: 25px;
+}
+
+/* ===================================
+   02 - NEBUTA MATSURI
+=================================== */
+
+.presentacion-nebuta {
+    background-color: #302522;
+    color: #F3ECE4;
+    padding: 60px 0;
+}
+
+/* Encabezado */
+
+.encabezado-nebuta {
+    display: flex;
+    justify-content: space-between;
+    border-bottom: 1px solid #C9AB83;
+    padding-bottom: 20px;
+}
+
+.encabezado-nebuta p {
+    font-family: 'Noto Serif JP', serif;
+    font-size: 16px;
+    color: #C9AB83;
+    margin: 0;
+}
+
+/* Composición principal */
+
+.composicion-nebuta {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 45px 0;
+}
+
+.texto-nebuta {
+    width: 600px;
+}
+
+/* Gráfica japonesa */
+
+.grafica-nebuta {
+    position: relative;
+    width: 500px;
+    height: 150px;
+}
+
+.circulo-nebuta {
+    position: absolute;
+    width: 145px;
+    height: 145px;
+    background-color: #681D29;
+    border: 1px solid #C9AB83;
+    border-radius: 50%;
+    top: 0;
+    left: 0;
+    right: 40px;
+}
+
+.grafica-nebuta span {
+    position: absolute;
+    top: 25px;
+    left: 25px;
+    font-family: 'Noto Serif JP', serif;
+    font-size: 75px;
+    font-weight: 600;
+    color: #C9AB83;
+}
+
+/* Tipografía */
+
+.etiqueta-nebuta {
+    font-family: 'Noto Serif JP', serif;
+    font-size: 16px;
+    color: #C9AB83;
+    margin: 20px 0 10px;
+}
+
+.texto-nebuta h2 {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 85px;
+    font-weight: 600;
+    line-height: 1;
+    color: #F3ECE4;
+    margin: 15px 0 25px;
+}
+
+.linea-nebuta {
+    width: 100px;
+    height: 2px;
+    background-color: #C9AB83;
+    margin: 25px 0;
+}
+
+.descripcion-nebuta {
+    font-family: 'Noto Serif JP', serif;
+    font-size: 17px;
+    line-height: 1.8;
+    color: #F3ECE4;
+    width: 500px;
+    margin: 0;
+}
+
+/* Fotografía */
+
+.fotografia-nebuta {
+    width: 490px;
+    margin: 0;
+}
+
+.marco-nebuta {
+    background-color: #681D29;
+    border: 1px solid #C9AB83;
+    padding: 15px;
+    overflow: hidden;
+}
+
+.marco-nebuta img {
+    display: block;
+    width: 100%;
+    border: 1px solid #C9AB83;
+    box-sizing: border-box;
+    transition: transform 0.4s;
+}
+
+.marco-nebuta img:hover {
+    transform: scale(1.03);
+}
+
+.fotografia-nebuta figcaption {
+    display: flex;
+    justify-content: space-between;
+    font-family: 'Noto Serif JP', serif;
+    font-size: 16px;
+    color: #C9AB83;
+    text-align: left;
+    margin-top: 15px;
+}
+/* Ondas decorativas */
+
+.ondas-nebuta {
+    height: 65px;
+    background-image: url("img/ornamento-seigaiha.png");
+    background-size: 400px auto;
+    background-position: center bottom;
+    background-repeat: repeat-x;
+    opacity: 0.6;
+    margin: 15px 0 25px;
+}
+
+/* Datos del festival */
+
+.datos-nebuta {
+    display: flex;
+    justify-content: space-between;
+    border-top: 1px solid #C9AB83;
+    border-bottom: 1px solid #C9AB83;
+    padding: 25px 0;
+}
+
+.dato-nebuta {
+    display: flex;
+    align-items: center;
+    width: 30%;
+}
+
+.dato-nebuta+.dato-nebuta {
+    border-left: 1px solid #C9AB83;
+    padding-left: 30px;
+}
+
+.kanji-dato-nebuta {
+    font-family: 'Noto Serif JP', serif;
+    font-size: 55px;
+    color: #C9AB83;
+    margin-right: 25px;
+}
+
+.dato-nebuta p {
+    font-family: 'Noto Serif JP', serif;
+    font-size: 16px;
+    color: #C9AB83;
+    margin: 0 0 5px;
+}
+
+.dato-nebuta h4 {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 32px;
+    font-weight: 600;
+    color: #F3ECE4;
+    margin: 0;
+}
+
+/* ===================================
+   NEBUTA - EL ARTE DE ILUMINAR
+=================================== */
+
+.momentos-nebuta {
+    background-color: #681D29;
+    color: #F3ECE4;
+    padding: 60px 0;
+}
+
+.encabezado-momentos-nebuta p {
+    font-family: 'Noto Serif JP', serif;
+    font-size: 16px;
+    color: #C9AB83;
+    border-bottom: 1px solid #C9AB83;
+    padding-bottom: 20px;
+    margin: 0;
+}
+
+.encabezado-momentos-nebuta h2 {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 80px;
+    font-weight: 600;
+    color: #F3ECE4;
+    line-height: 1;
+    margin: 35px 0 20px;
+}
+
+.encabezado-momentos-nebuta h2 span {
+    display: block;
+    color: #C9AB83;
+    font-style: italic;
+}
+
+/* Ilustración central */
+
+.ilustracion-nebuta {
+    position: relative;
+    width: 800px;
+    height: 510px;
+    margin: 0 auto;
+}
+
+.circulo-guerrero {
+    position: absolute;
+    width: 400px;
+    height: 400px;
+    background-color: #302522;
+    border-radius: 50%;
+    top: 35px;
+    left: 200px;
+}
+
+.aro-guerrero {
+    position: absolute;
+    width: 430px;
+    height: 430px;
+    border: 1px dashed #C9AB83;
+    border-radius: 50%;
+    top: 20px;
+    left: 185px;
+}
+
+.guerrero-nebuta {
+    position: absolute;
+    width: 550px;
+    top: 10px;
+    left: 125px;
+    transition: transform 0.4s;
+}
+
+.guerrero-nebuta:hover {
+    transform: scale(1.05);
+}
+
+.ilustracion-nebuta figcaption {
+    position: absolute;
+    bottom: 10px;
+    width: 100%;
+    text-align: center;
+    font-family: 'Noto Serif JP', serif;
+    font-size: 16px;
+    color: #C9AB83;
+}
+
+/* Columnas informativas */
+
+.actividades-nebuta {
+    display: flex;
+    justify-content: space-between;
+    padding-top: 25px;
+}
+
+.actividad-nebuta {
+    width: 30%;
+    text-align: center;
+}
+
+.actividad-nebuta span {
+    display: block;
+    font-family: 'Noto Serif JP', serif;
+    font-size: 55px;
+    color: #C9AB83;
+    border-bottom: 1px solid #C9AB83;
+    padding-bottom: 20px;
+}
+
+.actividad-nebuta h3 {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 42px;
+    font-weight: 600;
+    color: #F3ECE4;
+    margin: 20px 0 10px;
+}
+
+.actividad-nebuta p {
+    font-family: 'Noto Serif JP', serif;
+    font-size: 16px;
+    line-height: 1.8;
+    color: #F3ECE4;
+    margin: 0;
+}
+
+/* ===================================
+NEBUTA - DESTINO AOMORI
+=================================== */
+
+.destino-nebuta {
+    background-color: #F3ECE4;
+    padding: 60px 0;
+    color: #302522;
+}
+
+/* ===================================
+   03 - TANABATA MATSURI
+=================================== */
+
+.presentacion-tanabata {
+    background-color: #F3ECE4;
+    color: #302522;
+    padding: 60px 0;
+}
+
+/* Adornos colgantes */
+
+.adornos-tanabata {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    padding: 0 0 20px;
+}
+
+.adornos-tanabata img {
+    display: block;
+    width: 48%;
+    height: 350px;
+    object-fit: contain;
+    transition: transform 0.4s;
+}
+
+.adornos-tanabata img:hover {
+    transform: scale(1.03);
+}
+
+/* Composición principal */
+
+.composicion-tanabata {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 45px 0;
+}
+
+/* Textos */
+
+.texto-tanabata {
+    width: 620px;
+}
+
+.kanji-tanabata {
+    display: block;
+    font-family: 'Noto Serif JP', serif;
+    font-size: 85px;
+    font-weight: 600;
+    color: #C9AB83;
+}
+
+.texto-tanabata h2 {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 85px;
+    font-weight: 600;
+    line-height: 1;
+    color: #681D29;
+    margin: 20px 0;
+}
+
+.texto-tanabata h3 {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 42px;
+    font-weight: 500;
+    font-style: italic;
+    color: #302522;
+    margin: 15px 0;
+}
+
+.linea-tanabata {
+    width: 100px;
+    height: 2px;
+    background-color: #C9AB83;
+    margin: 25px 0;
+}
+
+.texto-tanabata p {
+    font-family: 'Noto Serif JP', serif;
+    font-size: 17px;
+    line-height: 1.8;
+    color: #302522;
+    width: 520px;
+    margin: 0;
+}
+
+/* Fotografía */
+
+.fotografia-tanabata {
+    width: 450px;
+    margin: 0;
+}
+
+.marco-tanabata {
+    background-color: #681D29;
+    padding: 12px;
+    border: 1px solid #C9AB83;
+    overflow: hidden;
+}
+
+.marco-tanabata img {
+    display: block;
+    width: 100%;
+    border: 1px solid #C9AB83;
+    box-sizing: border-box;
+    transition: transform 0.4s;
+}
+
+.marco-tanabata img:hover {
+    transform: scale(1.03);
+}
+
+.fotografia-tanabata figcaption {
+    font-family: 'Noto Serif JP', serif;
+    font-size: 16px;
+    color: #681D29;
+    text-align: right;
+    margin-top: 15px;
+}
+
+/* ===================================
+   TANABATA - EL SIGNIFICADO DE LOS DESEOS
+=================================== */
+
+.momentos-tanabata {
+    background-color: #302522;
+    color: #F3ECE4;
+    padding: 60px 0;
+}
+
+/* Encabezado */
+
+.encabezado-momentos-tanabata p {
+    font-family: 'Noto Serif JP', serif;
+    font-size: 16px;
+    color: #C9AB83;
+    border-bottom: 1px solid #C9AB83;
+    padding-bottom: 20px;
+    margin: 0;
+}
+
+.encabezado-momentos-tanabata h2 {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 80px;
+    font-weight: 600;
+    color: #F3ECE4;
+    line-height: 1;
+    margin: 35px 0;
+}
+
+.encabezado-momentos-tanabata h2 span {
+    display: block;
+    color: #C9AB83;
+    font-style: italic;
+}
+
+/* Composición de la leyenda */
+
+.leyenda-tanabata {
+    position: relative;
+    width: 1100px;
+    height: 440px;
+    margin: 0 auto;
+    overflow: hidden;
+}
+
+/* Vía Láctea */
+
+.via-lactea {
+    position: absolute;
+    width: 1150px;
+    height: 550px;
+    border: 65px solid #C9AB83;
+    border-radius: 50%;
+    opacity: 0.12;
+    top: 20px;
+    left: -50px;
+    transform: rotate(-20deg);
+}
+
+/* Camino de estrellas */
+
+.camino-estrellas {
+    position: absolute;
+    width: 720px;
+    height: 230px;
+    border-top: 2px dashed #C9AB83;
+    border-radius: 50%;
+    top: 75px;
+    left: 190px;
+}
+
+/* Estrellas decorativas */
+
+.estrellas-tanabata {
+    position: absolute;
+    width: 100%;
+    height: 440px;
+    object-fit: contain;
+    top: 0;
+    left: 0;
+    opacity: 0.7;
+}
+
+/* Orihime e Hikoboshi */
+
+.personaje-tanabata {
+    position: absolute;
+    width: 220px;
+    text-align: center;
+    top: 100px;
+}
+
+.orihime {
+    left: 130px;
+}
+
+.hikoboshi {
+    right: 130px;
+}
+
+.circulo-estrella {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 210px;
+    height: 210px;
+    background-color: #681D29;
+    border: 2px solid #C9AB83;
+    border-radius: 50%;
+    margin: 0 auto;
+    transition: transform 0.4s;
+}
+
+.circulo-estrella span {
+    font-size: 180px;
+    color: #C9AB83;
+    line-height: 1;
+}
+
+.circulo-estrella:hover {
+    transform: scale(1.08);
+}
+
+.personaje-tanabata h3 {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 35px;
+    font-weight: 500;
+    color: #F3ECE4;
+    margin: 20px 0;
+}
+
+/* Centro de la leyenda */
+
+.centro-leyenda {
+    position: absolute;
+    width: 240px;
+    top: 150px;
+    left: 430px;
+    text-align: center;
+}
+
+.centro-leyenda span {
+    font-family: 'Noto Serif JP', serif;
+    font-size: 90px;
+    color: #C9AB83;
+}
+
+.centro-leyenda p {
+    font-family: 'Noto Serif JP', serif;
+    font-size: 16px;
+    color: #C9AB83;
+    margin-top: 25px;
+}
+
+/* Descripción de la leyenda */
+
+.descripcion-leyenda {
+    font-family: 'Noto Serif JP', serif;
+    font-size: 17px;
+    line-height: 1.8;
+    color: #F3ECE4;
+    text-align: center;
+    width: 800px;
+    margin: 0 auto 45px;
+}
+
+/* Elementos tradicionales */
+
+.elementos-tanabata {
+    display: flex;
+    justify-content: space-between;
+    border-top: 1px solid #C9AB83;
+    padding-top: 35px;
+}
+
+.elemento-tanabata {
+    width: 30%;
+    text-align: center;
+}
+
+.elemento-tanabata img {
+    display: block;
+    width: 100%;
+    height: 300px;
+    object-fit: contain;
+    transition: transform 0.4s;
+}
+
+.elemento-tanabata img:hover {
+    transform: scale(1.05);
+}
+
+.elemento-tanabata h3 {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 42px;
+    font-weight: 600;
+    color: #C9AB83;
+    border-top: 1px solid #C9AB83;
+    padding-top: 20px;
+    margin: 20px 0 10px;
+}
+
+.elemento-tanabata p {
+    font-family: 'Noto Serif JP', serif;
+    font-size: 16px;
+    line-height: 1.8;
+    color: #F3ECE4;
+    margin: 0;
+}
+
+/* ===================================
+TANABATA - DESTINO SENDAI
+=================================== */
+
+.destino-tanabata {
+    background-color: #E8DCC8;
+    color: #302522;
+    padding: 60px 0;
+}
+
+/* ===================================
+   TANABATA - VIVÍ LA EXPERIENCIA
+=================================== */
+
+.experiencia-tanabata {
+    background-color: #681D29;
+}
+
+/* Estrella del sello */
+
+.experiencia-tanabata .sello-boleto p:first-child {
+    font-size: 35px;
+    color: #C9AB83;
+    margin: 0;
+}
+
+/* Botón de vuelos */
+
+.experiencia-tanabata .boton-vuelos {
+    background-color: #F3ECE4;
+    color: #681D29;
+    border: 1px solid #C9AB83;
+    transition: background-color 0.4s;
+}
+
+.experiencia-tanabata .boton-vuelos:hover {
+    background-color: #C9AB83;
+    color: #302522;
+}
+
+/* ===================================
+   04 - KANDA MATSURI
+   PRESENTACIÓN
+=================================== */
+
+.presentacion-kanda {
+    background-color: #E8DCC8;
+    color: #302522;
+    padding: 60px 0;
+}
+
+/* TORII DECORATIVO */
+
+.torii-kanda {
+    position: relative;
+    width: 1100px;
+    height: 270px;
+    margin: 35px auto 20px;
+}
+
+/* Techo superior */
+
+.techo-torii-kanda {
+    position: absolute;
+    width: 1100px;
+    height: 65px;
+    background-color: #302522;
+    border-radius: 0 0 50% 50%;
+    top: 0;
+    left: 0;
+}
+
+/* Vigas horizontales */
+
+.viga-superior-kanda {
+    position: absolute;
+    width: 1000px;
+    height: 35px;
+    background-color: #681D29;
+    border-radius: 0 0 50% 50%;
+    top: 70px;
+    left: 50px;
+}
+
+.viga-inferior-kanda {
+    position: absolute;
+    width: 900px;
+    height: 25px;
+    background-color: #681D29;
+    top: 155px;
+    left: 100px;
+}
+
+/* Pilares del torii */
+
+.pilar-kanda {
+    position: absolute;
+    width: 65px;
+    height: 180px;
+    background-color: #681D29;
+    top: 85px;
+}
+
+.pilar-izquierdo-kanda {
+    left: 160px;
+}
+
+.pilar-derecho-kanda {
+    right: 160px;
+}
+
+/* Placa central */
+
+.placa-torii-kanda {
+    position: absolute;
+    width: 95px;
+    height: 115px;
+    background-color: #302522;
+    border: 3px solid #C9AB83;
+    top: 70px;
+    left: 500px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.placa-torii-kanda span {
+    font-family: 'Noto Serif JP', serif;
+    font-size: 65px;
+    color: #C9AB83;
+}
+
+/* COMPOSICIÓN PRINCIPAL */
+
+.composicion-kanda {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 45px 0;
+}
+
+/* FOTOGRAFÍA */
+
+.fotografia-kanda {
+    width: 450px;
+    margin: 0;
+}
+
+.marco-kanda {
+    background-color: #681D29;
+    border: 1px solid #C9AB83;
+    padding: 12px;
+    overflow: hidden;
+}
+
+.marco-kanda img {
+    display: block;
+    width: 100%;
+    height: auto;
+    transition: transform 0.5s;
+}
+
+.marco-kanda:hover img {
+    transform: scale(1.04);
+}
+
+.fotografia-kanda figcaption {
+    font-family: 'Noto Serif JP', serif;
+    font-size: 16px;
+    color: #681D29;
+    margin-top: 15px;
+}
+
+/* INFORMACIÓN DEL FESTIVAL */
+
+.texto-kanda {
+    width: 620px;
+}
+
+.kanji-kanda {
+    font-family: 'Noto Serif JP', serif;
+    font-size: 85px;
+    font-weight: 700;
+    color: #681D29;
+}
+
+.texto-kanda h2 {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 85px;
+    font-weight: 600;
+    line-height: 1;
+    color: #302522;
+    margin: 20px 0 0;
+}
+
+.texto-kanda h3 {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 42px;
+    font-style: italic;
+    color: #681D29;
+    margin: 15px 0;
+    font-weight:500
+}
+
+.linea-kanda {
+    width: 100px;
+    height: 2px;
+    background-color: #C9AB83;
+    margin: 30px 0;
+}
+
+.texto-kanda p {
+    font-family: 'Noto Serif JP', serif;
+    font-size: 17px;
+    line-height: 1.8;
+    width: 550px;
+    color: #302522;
+}
+
+/* ===================================
+   KANDA - EL RECORRIDO DE LO SAGRADO
+=================================== */
+
+.momentos-kanda {
+    background-color: #681D29;
+    color: #F3ECE4;
+    padding: 60px 0;
+}
+
+/* ENCABEZADO */
+
+.etiqueta-momentos-kanda {
+    font-family: 'Noto Serif JP', serif;
+    font-size: 16px;
+    color: #C9AB83;
+    border-bottom: 1px solid #C9AB83;
+    padding-bottom: 20px;
+    margin: 0;
+}
+
+.encabezado-momentos-kanda h2 {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 80px;
+    font-weight: 600;
+    line-height: 1;
+    color: #F3ECE4;
+    margin: 35px 0 20px;
+}
+
+.encabezado-momentos-kanda h2 span {
+    display: block;
+    font-style: italic;
+    color: #C9AB83;
+}
+
+.subtitulo-momentos-kanda {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 27px;
+    font-style: italic;
+    color: #F3ECE4;
+}
+
+/* ILUSTRACIÓN CENTRAL */
+
+.ilustracion-kanda {
+    position: relative;
+    width: 850px;
+    height: 660px;
+    margin: 30px auto;
+}
+
+/* Círculo de fondo */
+
+.circulo-mikoshi-kanda {
+    position: absolute;
+    width: 540px;
+    height: 540px;
+    background-color: #963B45;
+    border-radius: 50%;
+    top: 30px;
+    left: 155px;
+}
+
+/* Aro dorado */
+
+.aro-mikoshi-kanda {
+    position: absolute;
+    width: 560px;
+    height: 560px;
+    border: 2px dashed #C9AB83;
+    border-radius: 50%;
+    top: 18px;
+    left: 143px;
+}
+
+/* Imagen del Mikoshi */
+
+.imagen-mikoshi-kanda {
+    position: absolute;
+    width: 720px;
+    height: auto;
+    top: 0;
+    left: 65px;
+    transition: transform 0.5s;
+}
+
+.imagen-mikoshi-kanda:hover {
+    transform: scale(1.04);
+}
+
+/* Epígrafe */
+
+.ilustracion-kanda figcaption {
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    width: 100%;
+    text-align: center;
+    font-family: 'Noto Serif JP', serif;
+    font-size: 16px;
+    color: #C9AB83;
+}
+
+/* TRES COLUMNAS INFORMATIVAS */
+
+.elementos-kanda {
+    display: flex;
+    justify-content: space-between;
+    padding-top: 35px;
+    border-top: 1px solid #C9AB83;
+}
+
+.elemento-kanda {
+    width: 350px;
+    text-align: center;
+}
+
+.elemento-kanda span {
+    font-family: 'Noto Serif JP', serif;
+    font-size: 55px;
+    color: #C9AB83;
+}
+
+.linea-elemento-kanda {
+    width: 100%;
+    height: 1px;
+    background-color: #C9AB83;
+    margin: 20px 0;
+}
+
+.elemento-kanda h3 {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 38px;
+    font-weight: 600;
+    color: #F3ECE4;
+    margin: 15px 0;
+}
+
+.elemento-kanda p {
+    font-family: 'Noto Serif JP', serif;
+    font-size: 16px;
+    line-height: 1.8;
+    color: #F3ECE4;
+    margin: 0;
+}
+
+/* ===================================
+KANDA - DESTINO TOKIO
+=================================== */
+
+.destino-kanda {
+    background-color: #F3ECE4;
+    color: #302522;
+    padding: 60px 0;
+}
+
+/* ===================================
+   KANDA - BOLETO TURÍSTICO
+=================================== */
+
+.experiencia-kanda {
+    background-color: #302522;
+}
+
+/* ===================================
+   05 - AWA ODORI
+=================================== */
+
+.presentacion-awa {
+    background-color: #F3ECE4;
+    color: #302522;
+    padding: 60px 0;
+}
+
+/* COMPOSICIÓN PRINCIPAL */
+
+.composicion-awa {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 45px 0;
+}
+
+/* TEXTOS */
+
+.texto-awa {
+    width: 620px;
+}
+
+.kanji-awa {
+    display: block;
+    font-family: "Noto Serif JP", serif;
+    font-size: 65px;
+    font-weight: 700;
+    color: #C9AB83;
+}
+
+.texto-awa h2 {
+    font-family: "Cormorant Garamond", serif;
+    font-size: 85px;
+    font-weight: 600;
+    color: #681D29;
+    margin: 10px 0;
+}
+
+.texto-awa h3 {
+    font-family: "Cormorant Garamond", serif;
+    font-size: 42px;
+    font-style: italic;
+    font-weight: 500;
+    color: #302522;
+    line-height: 1.1;
+    margin: 15px 0;
+}
+
+.linea-awa {
+    width: 85px;
+    height: 2px;
+    background-color: #C9AB83;
+    margin: 25px 0;
+}
+
+.texto-awa p {
+    font-family: "Noto Serif JP", serif;
+    font-size: 17px;
+    line-height: 1.8;
+    width: 550px;
+}
+
+/* FOTOGRAFÍA */
+
+.fotografia-awa {
+    width: 480px;
+    margin: 0;
+}
+
+.marco-awa {
+    border-radius: 20px;
+    overflow: hidden;
+}
+
+.marco-awa img {
+    display: block;
+    width: 100%;
+    transition: transform 0.5s;
+}
+
+.marco-awa:hover img {
+    transform: scale(1.04);
+}
+
+.fotografia-awa figcaption {
+    font-family: "Noto Serif JP", serif;
+    font-size: 16px;
+    font-weight: 700;
+    color: #681D29;
+    text-align: right;
+    margin-top: 15px;
+}
+
+/* ===================================
+   AWA ODORI - BAILAR PARA CELEBRAR
+=================================== */
+
+.momentos-awa {
+    background-color: #E8DCC8;
+    color: #302522;
+    padding: 60px 0;
+}
+
+/* TÍTULO */
+
+.encabezado-momentos-awa {
+    padding-top: 35px;
+}
+
+.encabezado-momentos-awa h2 {
+    font-family: "Cormorant Garamond", serif;
+    font-size: 80px;
+    font-weight: 700;
+    line-height: 1;
+    margin: 0;
+}
+
+.encabezado-momentos-awa h2 span {
+    display: block;
+    color: #681D29;
+    font-style: italic;
+}
+
+/* ILUSTRACIÓN PRINCIPAL */
+
+.ilustracion-awa {
+    position: relative;
+    width: 1100px;
+    height: 650px;
+    margin: 30px auto 0;
+}
+
+/* CÍRCULO DECORATIVO */
+
+.circulo-awa {
+    position: absolute;
+    width: 580px;
+    height: 580px;
+    top: 35px;
+    left: 260px;
+    background-color: #D9C9AD;
+    border-radius: 50%;
+}
+
+/* BAILARINAS */
+
+.bailarinas-awa {
+    position: absolute;
+    width: 850px;
+    top: 0;
+    left: 125px;
+    transition: transform 0.5s;
+}
+
+.bailarinas-awa:hover {
+    transform: scale(1.04);
+}
+
+/* LÍNEAS DECORATIVAS */
+
+.ondas-awa {
+    position: relative;
+    width: 1100px;
+    height: 65px;
+    margin: 0 auto;
+    overflow: hidden;
+}
+
+.onda-awa-uno {
+    position: absolute;
+    width: 1100px;
+    height: 150px;
+    top: 15px;
+    left: 0;
+    border-top: 3px solid #681D29;
+    border-radius: 50%;
+}
+
+.onda-awa-dos {
+    position: absolute;
+    width: 1100px;
+    height: 150px;
+    top: 35px;
+    left: 0;
+    border-top: 2px solid #963B45;
+    border-radius: 50%;
+}
+
+/* DESCRIPCIÓN */
+
+.descripcion-momentos-awa {
+    font-family: "Noto Serif JP", serif;
+    font-size: 17px;
+    line-height: 1.8;
+    text-align: center;
+    width: 950px;
+    margin: 20px auto 40px;
+}
+
+/* TARJETAS */
+
+.elementos-awa {
+    display: flex;
+    justify-content: space-between;
+}
+
+.elemento-awa {
+    width: 32%;
+    background-color: #681D29;
+    color: #F3ECE4;
+    text-align: center;
+    padding: 35px 25px;
+    box-sizing: border-box;
+    transition: background-color 0.4s;
+}
+
+.elemento-awa:hover {
+    background-color: #963B45;
+}
+
+.elemento-awa span {
+    font-family: "Noto Serif JP", serif;
+    font-size: 55px;
+    color: #C9AB83;
+}
+
+.linea-elemento-awa {
+    width: 45px;
+    height: 2px;
+    background-color: #C9AB83;
+    margin: 15px auto;
+}
+
+.elemento-awa h3 {
+    font-family: "Cormorant Garamond", serif;
+    font-size: 38px;
+    margin: 10px 0;
+}
+
+.elemento-awa p {
+    font-family: "Noto Serif JP", serif;
+    font-size: 16px;
+    line-height: 1.8;
+    margin: 0;
+}
+
+/* ===================================
+AWA ODORI - DESTINO TOKUSHIMA
+=================================== */
+
+.destino-awa {
+    background-color: #F3ECE4;
+    color: #302522;
+    padding: 60px 0;
+}
+
+/* ===================================
+   AWA ODORI - BOLETO TURÍSTICO
+=================================== */
+
+.experiencia-awa {
+    background-color: #302522;
+}
+
+/* ABANICO DECORATIVO */
+
+.abanico-boleto-awa {
+    width: 280px;
+    text-align: center;
+}
+
+.abanico-boleto-awa img {
+    display: block;
+    width: 100%;
+    transition: transform 0.5s;
+}
+
+.abanico-boleto-awa:hover img {
+    transform: rotate(-8deg) scale(1.05);
+}
+
+/* ===================================
+   06 - JIDAI MATSURI
+=================================== */
+
+.presentacion-jidai {
+    background-color: #E8DCC8;
+    color: #302522;
+    padding: 60px 0;
+}
+
+/* COMPOSICIÓN PRINCIPAL */
+
+.composicion-jidai {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 45px 0;
+}
+
+/* FOTOGRAFÍA */
+
+.fotografia-jidai {
+    width: 480px;
+    margin: 0;
+}
+
+.marco-jidai {
+    border-radius: 20px;
+    overflow: hidden;
+}
+
+.marco-jidai img {
+    display: block;
+    width: 100%;
+    transition: transform 0.5s;
+}
+
+.marco-jidai:hover img {
+    transform: scale(1.04);
+}
+
+.fotografia-jidai figcaption {
+    font-family: "Noto Serif JP", serif;
+    font-size: 16px;
+    font-weight: 700;
+    color: #681D29;
+    text-align: right;
+    margin-top: 15px;
+}
+
+/* TEXTOS */
+
+.texto-jidai {
+    width: 620px;
+}
+
+.kanji-jidai {
+    display: block;
+    font-family: "Noto Serif JP", serif;
+    font-size: 75px;
+    font-weight: 700;
+    color: #681D29;
+}
+
+.texto-jidai h2 {
+    font-family: "Cormorant Garamond", serif;
+    font-size: 85px;
+    font-weight: 600;
+    color: #302522;
+    margin: 10px 0;
+}
+
+.texto-jidai h3 {
+    font-family: "Cormorant Garamond", serif;
+    font-size: 42px;
+    font-style: italic;
+    font-weight: 500;
+    color: #681D29;
+    line-height: 1.1;
+    margin: 15px 0;
+}
+
+.linea-jidai {
+    width: 85px;
+    height: 2px;
+    background-color: #C9AB83;
+    margin: 25px 0;
+}
+
+.texto-jidai p {
+    font-family: "Noto Serif JP", serif;
+    font-size: 17px;
+    line-height: 1.8;
+    width: 550px;
+}
+
+/* ===================================
+   JIDAI MATSURI - MOMENTOS
+=================================== */
+
+.momentos-jidai {
+    background-color: #302522;
+    color: #F3ECE4;
+    padding: 60px 0;
+}
+
+.momentos-jidai .encabezado-festival p {
+    color: #C9AB83;
+}
+
+/* TÍTULO PRINCIPAL */
+
+.encabezado-momentos-jidai {
+    padding-top: 35px;
+}
+
+.encabezado-momentos-jidai h2 {
+    font-family: "Cormorant Garamond", serif;
+    font-size: 80px;
+    font-weight: 700;
+    line-height: 1;
+    margin: 0;
+}
+
+.encabezado-momentos-jidai h2 span {
+    display: block;
+    color: #C9AB83;
+    font-style: italic;
+}
+
+/* PERGAMINO */
+
+.pergamino-jidai {
+    position: relative;
+    width: 1100px;
+    margin: 30px auto 40px;
+}
+
+.fondo-pergamino-jidai {
+    display: block;
+    width: 100%;
+}
+
+/* KANJI DEL PERGAMINO */
+
+.titulo-pergamino-jidai {
+    position: absolute;
+    top: 15%;
+    left: 15%;
+    width: 70%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.titulo-pergamino-jidai span {
+    font-family: "Noto Serif JP", serif;
+    font-size: 65px;
+    color: #681D29;
+}
+
+.adorno-pergamino-jidai {
+    width: 180px;
+    height: 2px;
+    background-color: #C9AB83;
+}
+
+/* PERSONAJES HISTÓRICOS */
+
+.personajes-jidai {
+    position: absolute;
+    top: 28%;
+    left: 15%;
+    width: 70%;
+    height: 48%;
+    object-fit: contain;
+    transition: transform 0.5s;
+}
+
+.personajes-jidai:hover {
+    transform: scale(1.04);
+}
+
+/* NOMBRES DE LOS PERSONAJES */
+
+.nombres-personajes-jidai {
+    position: absolute;
+    bottom: 18%;
+    left: 25%;
+    width: 50%;
+    display: flex;
+    justify-content: space-between;
+}
+
+.nombres-personajes-jidai span {
+    width: 33%;
+    text-align: center;
+    font-family: "Noto Serif JP", serif;
+    font-size: 18px;
+    font-weight: 700;
+    color: #681D29;
+}
+
+/* PERÍODOS HISTÓRICOS */
+
+.elementos-jidai {
+    display: flex;
+    justify-content: space-between;
+}
+
+.elemento-jidai {
+    width: 31%;
+}
+
+.elemento-jidai span {
+    font-family: "Noto Serif JP", serif;
+    font-size: 48px;
+    color: #C9AB83;
+    transition: color 0.4s;
+}
+
+.elemento-jidai:hover span {
+    color: #F3ECE4;
+}
+
+.linea-elemento-jidai {
+    width: 100%;
+    height: 1px;
+    background-color: #C9AB83;
+    margin: 15px 0;
+}
+
+.elemento-jidai h3 {
+    font-family: "Cormorant Garamond", serif;
+    font-size: 38px;
+    color: #F3ECE4;
+    margin: 15px 0;
+}
+
+.elemento-jidai p {
+    font-family: "Noto Serif JP", serif;
+    font-size: 16px;
+    line-height: 1.8;
+}
+
+/* DESCRIPCIÓN FINAL */
+
+.descripcion-momentos-jidai {
+    font-family: "Noto Serif JP", serif;
+    font-size: 17px;
+    line-height: 1.8;
+    border-top: 1px solid #C9AB83;
+    padding-top: 30px;
+    margin-top: 35px;
+}
+
+/* ===================================
+JIDAI MATSURI - DESTINO KIOTO
+=================================== */
+
+.destino-jidai {
+    background-color: #F3ECE4;
+    color: #302522;
+    padding: 60px 0;
+}
+
+/* ===================================
+   07 - CIERRE DE FESTIVALES
+=================================== */
+
+.cierre-festivales {
+    position: relative;
+    background-color: #681D29;
+    color: #F3ECE4;
+    text-align: center;
+    padding: 35px 0 0;
+    overflow: hidden;
+}
+
+/* ABANICO */
+
+.abanico-cierre {
+    position: relative;
+    width: 650px;
+    margin: 0 auto;
+    transition: transform 0.5s;
+}
+
+.abanico-cierre img {
+    display: block;
+    width: 100%;
+}
+
+.abanico-cierre:hover {
+    transform: scale(1.04);
+}
+
+/* SELLO CENTRAL */
+
+.sello-abanico {
+    position: absolute;
+    top: 23%;
+    left: 40%;
+    width: 20%;
+    height: 130px;
+    background-color: #681D29;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.sello-abanico span {
+    font-family: "Noto Serif JP", serif;
+    font-size: 80px;
+    color: #C9AB83;
+}
+
+/* DECORACIONES LATERALES */
+
+.ondas-cierre-izquierda {
+    position: absolute;
+    top: 240px;
+    left: -170px;
+    width: 420px;
+}
+
+.ondas-cierre-derecha {
+    position: absolute;
+    top: 240px;
+    right: -170px;
+    width: 420px;
+}
+
+/* TEXTOS */
+
+.texto-cierre-festivales {
+    position: relative;
+    padding-bottom: 65px;
+}
+
+.japones-cierre-festivales {
+    font-family: "Noto Serif JP", serif;
+    font-size: 22px;
+    color: #C9AB83;
+    margin: 0 0 25px;
+}
+
+.texto-cierre-festivales h2 {
+    font-family: "Cormorant Garamond", serif;
+    font-size: 75px;
+    font-weight: 700;
+    line-height: 1.1;
+    margin: 0;
+}
+
+.texto-cierre-festivales h2 span {
+    display: block;
+    font-style: italic;
+    color: #C9AB83;
+    margin-top: 10px;
+}
+
+.descripcion-cierre-festivales {
+    font-family: "Noto Serif JP", serif;
+    font-size: 17px;
+    line-height: 1.8;
+    width: 750px;
+    margin: 30px auto;
+}
+
+/* BOTÓN CULTURA */
+
+.boton-cierre-festivales {
+    display: inline-block;
+    font-family: "Noto Serif JP", serif;
+    font-size: 17px;
+    color: #F3ECE4;
+    border: 1px solid #C9AB83;
+    padding: 20px 45px;
+    text-decoration: none;
+    transition: background-color 0.4s, color 0.4s;
+}
+
+.boton-cierre-festivales:hover {
+    background-color: #C9AB83;
+    color: #681D29;
+}
+
+/* ONDAS INFERIORES */
+
+.ondas-inferiores-festivales {
+    width: 100%;
+    height: 110px;
+    background-image: url("img/ornamento-seigaiha.png");
+    background-repeat: repeat-x;
+    background-position: center bottom;
+    background-size: 300px auto;
+}
+
+/*==================================
+CULTURA - PORTADA
+================================== */
+
+.portada-cultura {
+    background-color: #E8DCC8;
+    padding: 45px 0 30px;
+    overflow: hidden;
+}
+
+.contenedor-cultura {
+    width: 1200px;
+    margin: 0 auto;
+}
+
+.encabezado-cultura {
+    display: flex;
+    justify-content: space-between;
+    border-bottom: 1px solid #C9AB83;
+    padding-bottom: 15px;
+    color: #681D29;
+    font-size: 16px;
+    font-weight: 600;
+}
+
+.composicion-cultura {
+    position: relative;
+    height: 650px;
+}
+
+.kanji-fondo-cultura {
+    position: absolute;
+    top: 30px;
+    left: 50px;
+    font-family: "Noto Serif JP", serif;
+    font-size: 450px;
+    color: #D9C7AD;
+    line-height: 1.2;
+}
+
+.circulo-portada-cultura {
+    position: absolute;
+    width: 510px;
+    height: 510px;
+    background-color: #963B45;
+    border-radius: 50%;
+    top: 65px;
+    left: 345px;
+}
+
+/* ILUSTRACIONES DE PORTADA */
+
+.kimono-portada-cultura {
+    position: absolute;
+    width: 410px;
+    height: auto;
+    top: 65px;
+    left: 30px;
+    transform: rotate(-12deg);
+}
+
+.shamisen-portada-cultura {
+    position: absolute;
+    width: 155px;
+    height: auto;
+    top: 20px;
+    right: 140px;
+    transform: rotate(25deg);
+}
+
+.comida-portada-cultura {
+    position: absolute;
+    width: 270px;
+    height: auto;
+    bottom: 45px;
+    right: 15px;
+}
+
+/* TÍTULO CENTRAL DE CULTURA */
+
+.titulo-portada-cultura {
+    position: absolute;
+    width: 450px;
+    top: 125px;
+    left: 375px;
+    background-color: #F3ECE4;
+    border: 2px solid #C9AB83;
+    padding: 45px 0 55px;
+    text-align: center;
+}
+
+.etiqueta-cultura {
+    color: #681D29;
+    font-size: 16px;
+    font-weight: 700;
+    letter-spacing: 3px;
+    margin: 0;
+}
+
+.titulo-portada-cultura h1 {
+    font-family: "Cormorant Garamond", serif;
+    font-size: 76px;
+    line-height: 75px;
+    font-weight: 600;
+    color: #302522;
+    margin: 25px 0;
+}
+
+.titulo-portada-cultura h1 em {
+    display: block;
+    color: #681D29;
+    font-weight: 600;
+}
+
+.linea-portada-cultura {
+    width: 65px;
+    height: 2px;
+    background-color: #C9AB83;
+    margin: 25px auto;
+}
+
+.descripcion-portada-cultura {
+    color: #302522;
+    font-size: 19px;
+    line-height: 28px;
+    margin: 0;
+}
+
+.sello-portada-cultura {
+    position: absolute;
+    bottom: -25px;
+    left: 200px;
+    width: 50px;
+    height: 50px;
+    background-color: #681D29;
+    color: #C9AB83;
+    font-family: "Noto Serif JP", serif;
+    font-size: 30px;
+    line-height: 50px;
+}
+
+/* ==================================
+CULTURA - NAVEGACIÓN INTERNA
+================================== */
+
+.explorar-cultura {
+    background-color: #E8DCC8;
+    padding: 20px 0 80px;
+}
+
+.titulo-explorar-cultura {
+    text-align: center;
+    margin-bottom: 35px;
+}
+
+.titulo-explorar-cultura span {
+    font-family: "Noto Serif JP", serif;
+    font-size: 18px;
+    color: #681D29;
+    letter-spacing: 4px;
+}
+
+.titulo-explorar-cultura h2 {
+    font-family: "Cormorant Garamond", serif;
+    font-size: 48px;
+    font-weight: 600;
+    color: #302522;
+    margin: 15px 0;
+}
+
+.navegacion-cultura {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+}
+
+.boton-cultura {
+    display: block;
+    width: 32%;
+    box-sizing: border-box;
+    background-color: #681D29;
+    border: 1px solid #C9AB83;
+    padding: 25px 30px;
+    margin-bottom: 20px;
+    text-decoration: none;
+    color: #F3ECE4;
+    transition: background-color 0.3s, color 0.3s;
+}
+
+.boton-cultura-oscuro {
+    background-color: #302522;
+}
+
+.superior-boton-cultura {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    color: #C9AB83;
+    font-size: 18px;
+    border-bottom: 1px solid #C9AB83;
+    padding-bottom: 15px;
+}
+
+.kanji-boton-cultura {
+    font-family: "Noto Serif JP", serif;
+    font-size: 48px;
+}
+
+.inferior-boton-cultura {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    font-family: "Cormorant Garamond", serif;
+    font-size: 25px;
+    font-weight: 600;
+    padding-top: 15px;
+}
+
+.boton-cultura:hover {
+    background-color: #C9AB83;
+    color: #681D29;
+    text-decoration: none;
+}
+
+.boton-cultura:hover .superior-boton-cultura {
+    color: #681D29;
+    border-bottom-color: #681D29;
+}
+
+/* ==================================
+CULTURA - VESTIMENTA TRADICIONAL
+================================== */
+
+.seccion-vestimenta {
+    background-color: #F3ECE4;
+    padding: 60px 0;
+}
+
+.composicion-vestimenta {
+    position: relative;
+    height: 740px;
+}
+
+.fondo-kimono {
+    position: absolute;
+    width: 400px;
+    height: 640px;
+    background-color: #E8DCC8;
+    top: 50px;
+    left: 400px;
+    text-align: center;
+}
+
+.fondo-kimono span {
+    font-family: "Noto Serif JP", serif;
+    font-size: 340px;
+    color: #D9C7AD;
+    line-height: 640px;
+}
+
+.titulo-vestimenta {
+    position: absolute;
+    top: 45px;
+    left: 0;
+}
+
+.titulo-vestimenta h2 {
+    font-family: "Cormorant Garamond", serif;
+    font-size: 76px;
+    font-weight: 600;
+    line-height: 76px;
+    color: #302522;
+    margin: 0;
+}
+
+.titulo-vestimenta h2 em {
+    display: block;
+    color: #681D29;
+}
+
+.kimono-vestimenta {
+    position: absolute;
+    width: 550px;
+    height: auto;
+    top: 65px;
+    left: 325px;
+}
+
+/* PARTES DEL KIMONO */
+
+.referencia-kimono {
+    position: absolute;
+    width: 260px;
+}
+
+.referencia-kimono h3 {
+    font-family: "Cormorant Garamond", serif;
+    font-size: 32px;
+    font-weight: 600;
+    color: #681D29;
+    margin: 0 0 10px;
+}
+
+.referencia-kimono p {
+    font-size: 19px;
+    color: #302522;
+    margin: 10px 0;
+}
+
+.linea-referencia {
+    position: relative;
+    width: 100%;
+    height: 1px;
+    background-color: #C9AB83;
+}
+
+.referencia-sode {
+    top: 280px;
+    left: 25px;
+    width: 380px;
+}
+
+.referencia-eri {
+    top: 80px;
+    right: 0;
+    width: 420px;
+    text-align: right;
+}
+
+.referencia-obi {
+    top: 265px;
+    right: 0;
+    width: 510px;
+    text-align: right;
+}
+
+.referencia-estampados {
+    top: 510px;
+    left: 25px;
+    width: 560px;
+}
+
+.referencia-sode .linea-referencia:after,
+.referencia-estampados .linea-referencia:after {
+    content: "";
+    position: absolute;
+    width: 8px;
+    height: 8px;
+    border-radius: 50%;
+    background-color: #C9AB83;
+    right: 0;
+    top: -3px;
+}
+
+.referencia-eri .linea-referencia:before,
+.referencia-obi .linea-referencia:before {
+    content: "";
+    position: absolute;
+    width: 8px;
+    height: 8px;
+    border-radius: 50%;
+    background-color: #C9AB83;
+    left: 0;
+    top: -3px;
+}
+
+.nombre-kimono {
+    position: absolute;
+    bottom: 100px;
+    right: 100px;
+    text-align: center;
+    color: #681D29;
+}
+
+.nombre-kimono span {
+    font-family: "Noto Serif JP", serif;
+    font-size: 55px;
+}
+
+.nombre-kimono p {
+    font-size: 18px;
+    font-weight: 700;
+    letter-spacing: 4px;
+    margin: 10px 0;
+}
+
+.descripcion-vestimenta {
+    border-top: 1px solid #C9AB83;
+    padding-top: 25px;
+    text-align: center;
+}
+
+.descripcion-vestimenta p {
+    width: 850px;
+    margin: 0 auto;
+    font-size: 22px;
+    line-height: 32px;
+    color: #302522;
+}
+
+/* ==================================
+   CULTURA - ESTAMPADOS TRADICIONALES
+================================== */
+
+.tejidos-cultura {
+    margin-top: 70px;
+    padding: 30px 0 40px;
+    border-top: 1px solid #C9AB83;
+    border-bottom: 1px solid #C9AB83;
+}
+
+.encabezado-tejidos {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.encabezado-tejidos h3 {
+    font-family: "Cormorant Garamond", serif;
+    font-size: 44px;
+    font-weight: 600;
+    color: #681D29;
+    margin: 0;
+}
+
+.encabezado-tejidos span {
+    font-family: "Noto Serif JP", serif;
+    font-size: 20px;
+    color: #681D29;
+}
+
+.introduccion-tejidos {
+    width: 850px;
+    font-size: 20px;
+    line-height: 30px;
+    color: #302522;
+    text-align: left;
+    margin: 25px 0 40px;
+}
+
+.galeria-tejidos {
+    display: flex;
+    justify-content: space-between;
+    margin-top: 50px;
+}
+
+.muestra-tejido {
+    width: 23%;
+    border: 1px solid #C9AB83;
+    box-sizing: border-box;
+}
+
+.imagen-tejido {
+    width: 100%;
+    height: 260px;
+    overflow: hidden;
+}
+
+.imagen-tejido img {
+    display: block;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: transform 0.4s;
+}
+
+.informacion-tejido {
+    background-color: #681D29;
+    color: #F3ECE4;
+    padding: 20px;
+    transition: background-color 0.3s, color 0.3s;
+}
+
+.informacion-tejido span {
+    font-family: "Noto Serif JP", serif;
+    font-size: 20px;
+    color: #C9AB83;
+}
+
+.informacion-tejido h4 {
+    font-family: "Cormorant Garamond", serif;
+    font-size: 30px;
+    font-weight: 600;
+    margin: 8px 0;
+}
+
+.informacion-tejido p {
+    width: 100%;
+    font-size: 18px;
+    line-height: 26px;
+    text-align: center;
+    margin: 10px 0 0;
+    color: inherit;
+}
+
+.muestra-tejido:hover .imagen-tejido img {
+    transform: scale(1.08);
+}
+
+.muestra-tejido:hover .informacion-tejido {
+    background-color: #C9AB83;
+    color: #681D29;
+}
+
+.muestra-tejido:hover .informacion-tejido span {
+    color: #681D29;
+}
+
+.tejidos-cultura .introduccion-tejidos {
+    width: 850px;
+    text-align: left;
+    margin: 25px 0 0 0;
+    padding: 0;
+}
+
+/* ==================================
+   CULTURA - OTRAS VESTIMENTAS
+================================== */
+
+.otras-vestimentas {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background-color: #E8DCC8;
+    padding: 45px;
+    margin-top: 60px;
+}
+
+.texto-otras-vestimentas {
+    width: 40%;
+}
+
+.texto-otras-vestimentas span {
+    font-size: 16px;
+    font-weight: 600;
+    color: #681D29;
+}
+
+.texto-otras-vestimentas h3 {
+    font-family: "Cormorant Garamond", serif;
+    font-size: 48px;
+    line-height: 50px;
+    font-weight: 600;
+    color: #302522;
+    margin: 25px 0;
+}
+
+.texto-otras-vestimentas h3 em {
+    display: block;
+    color: #681D29;
+}
+
+.linea-otras-vestimentas {
+    width: 65px;
+    height: 2px;
+    background-color: #C9AB83;
+    margin: 25px 0;
+}
+
+.texto-otras-vestimentas p {
+    width: 100%;
+    font-size: 20px;
+    line-height: 30px;
+    text-align: left;
+    color: #302522;
+    margin: 0;
+}
+
+.prendas-tradicionales {
+    display: flex;
+    justify-content: space-between;
+    width: 55%;
+}
+
+.prenda-tradicional {
+    width: 47%;
+    text-align: center;
+}
+
+.prenda-tradicional img {
+    display: block;
+    height: 280px;
+    width: auto;
+    max-width: 100%;
+    margin: 0 auto 20px;
+    transition: transform 0.3s;
+}
+
+.prenda-tradicional span {
+    font-family: "Noto Serif JP", serif;
+    font-size: 22px;
+    color: #681D29;
+}
+
+.prenda-tradicional h4 {
+    font-family: "Cormorant Garamond", serif;
+    font-size: 34px;
+    color: #681D29;
+    margin: 10px 0;
+}
+
+.prenda-tradicional p {
+    width: 100%;
+    font-size: 18px;
+    line-height: 26px;
+    text-align: center;
+    color: #302522;
+    margin: 0;
+}
+
+.prenda-tradicional:hover img {
+    transform: scale(1.05);
+}
+
+/* ==================================
+   CULTURA - CIERRE DE VESTIMENTA
+================================== */
+
+.cierre-vestimenta {
+    background-color: #681D29;
+    padding: 45px;
+    margin-top: 60px;
+}
+
+.encabezado-cierre-vestimenta {
+    display: flex;
+    justify-content: space-between;
+    border-bottom: 1px solid #C9AB83;
+    padding-bottom: 20px;
+    color: #C9AB83;
+    font-size: 16px;
+}
+
+.composicion-cierre-vestimenta {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-top: 40px;
+}
+
+.marco-foto-vestimenta {
+    width: 40%;
+    padding: 10px;
+    border: 1px solid #C9AB83;
+    box-sizing: border-box;
+    overflow: hidden;
+}
+
+.marco-foto-vestimenta img {
+    display: block;
+    width: 100%;
+    height: auto;
+    transition: transform 0.4s;
+}
+
+.marco-foto-vestimenta:hover img {
+    transform: scale(1.05);
+}
+
+.texto-cierre-vestimenta {
+    width: 52%;
+}
+
+.kanji-cierre-vestimenta {
+    display: block;
+    font-family: "Noto Serif JP", serif;
+    font-size: 110px;
+    color: #963B45;
+}
+
+.texto-cierre-vestimenta h3 {
+    font-family: "Cormorant Garamond", serif;
+    font-size: 65px;
+    line-height: 65px;
+    font-weight: 600;
+    color: #F3ECE4;
+    margin: 15px 0 25px;
+}
+
+.texto-cierre-vestimenta h3 em {
+    display: block;
+    color: #C9AB83;
+}
+
+.linea-cierre-vestimenta {
+    width: 65px;
+    height: 2px;
+    background-color: #C9AB83;
+    margin: 30px 0;
+}
+
+.texto-cierre-vestimenta p {
+    width: 100%;
+    font-size: 22px;
+    line-height: 32px;
+    color: #F3ECE4;
+    text-align: left;
+    margin: 0;
+}
+
+.texto-cierre-vestimenta .frase-cierre-vestimenta {
+    border-top: 1px solid #C9AB83;
+    padding-top: 25px;
+    margin-top: 35px;
+    font-size: 25px;
+    font-style: italic;
+    color: #C9AB83;
+}
+
+/* ==================================
+   CULTURA - MÚSICA Y DANZA
+================================== */
+
+.seccion-musica {
+    background-color: #302522;
+    padding: 60px 0;
+}
+
+.encabezado-musica {
+    display: flex;
+    justify-content: space-between;
+    border-bottom: 1px solid #C9AB83;
+    padding-bottom: 20px;
+    color: #C9AB83;
+    font-size: 16px;
+}
+
+.composicion-musica {
+    position: relative;
+    height: 720px;
+    overflow: hidden;
+}
+
+.kanji-fondo-musica {
+    position: absolute;
+    font-family: "Noto Serif JP", serif;
+    font-size: 550px;
+    color: #3E302A;
+    top: 20px;
+    right: 80px;
+}
+
+.titulo-musica {
+    position: absolute;
+    top: 45px;
+    left: 0;
+    width: 500px;
+}
+
+.titulo-musica h2 {
+    font-family: "Cormorant Garamond", serif;
+    font-size: 76px;
+    line-height: 76px;
+    font-weight: 600;
+    color: #F3ECE4;
+    margin: 0;
+}
+
+.titulo-musica h2 em {
+    display: block;
+    color: #C9AB83;
+}
+
+.titulo-musica p {
+    width: 420px;
+    font-size: 20px;
+    line-height: 28px;
+    text-align: left;
+    color: #F3ECE4;
+    margin: 25px 0 0;
+}
+
+.lineas-musica {
+    position: absolute;
+    width: 100%;
+    top: 330px;
+    left: 0;
+    transform: rotate(-8deg);
+}
+
+.lineas-musica div {
+    width: 100%;
+    height: 35px;
+    border-bottom: 1px solid #79664F;
+    border-radius: 50%;
+}
+
+.instrumento-taiko {
+    position: absolute;
+    width: 370px;
+    top: 325px;
+    left: 25px;
+}
+
+.instrumento-taiko img {
+    display: block;
+    width: 100%;
+    height: auto;
+    transform: rotate(-12deg);
+    transition: transform 0.3s;
+}
+
+.instrumento-shamisen {
+    position: absolute;
+    width: 125px;
+    top: 65px;
+    left: 650px;
+}
+
+.instrumento-shamisen img {
+    display: block;
+    width: 100%;
+    height: auto;
+    transform: rotate(32deg);
+    transition: transform 0.3s;
+}
+
+.instrumento-shinobue {
+    position: absolute;
+    width: 160px;
+    top: 190px;
+    right: 30px;
+}
+
+.instrumento-shinobue img {
+    display: block;
+    width: 65px;
+    height: auto;
+    margin: 30px auto 0;
+    transform: rotate(25deg);
+    transition: transform 0.3s;
+}
+
+.composicion-musica h3 {
+    font-family: "Cormorant Garamond", serif;
+    font-size: 26px;
+    color: #C9AB83;
+    font-weight: 600;
+    text-align: center;
+    margin: 25px 0;
+}
+
+.instrumento-taiko:hover img {
+    transform: rotate(-12deg) scale(1.08);
+}
+
+.instrumento-shamisen:hover img {
+    transform: rotate(32deg) scale(1.08);
+}
+
+.instrumento-shinobue:hover img {
+    transform: rotate(25deg) scale(1.08);
+}
+
+.informacion-instrumentos {
+    display: flex;
+    justify-content: space-between;
+    border-top: 1px solid #C9AB83;
+    border-bottom: 1px solid #C9AB83;
+    padding: 35px 0;
+}
+
+.detalle-instrumento {
+    width: 30%;
+}
+
+.detalle-instrumento span {
+    font-family: "Noto Serif JP", serif;
+    font-size: 28px;
+    color: #C9AB83;
+}
+
+.detalle-instrumento h3 {
+    font-family: "Cormorant Garamond", serif;
+    font-size: 38px;
+    color: #F3ECE4;
+    margin: 10px 0;
+}
+
+.detalle-instrumento h4 {
+    font-size: 22px;
+    font-weight: 600;
+    color: #C9AB83;
+    margin: 15px 0;
+}
+
+.detalle-instrumento p {
+    width: 100%;
+    font-size: 19px;
+    line-height: 28px;
+    text-align: left;
+    color: #F3ECE4;
+    margin: 0;
+}
+
+/* ==================================
+   CULTURA - DANZAS TRADICIONALES
+================================== */
+
+.danzas-cultura {
+    margin-top: 70px;
+}
+
+.encabezado-danzas {
+    display: flex;
+    justify-content: space-between;
+    border-bottom: 1px solid #C9AB83;
+    padding-bottom: 20px;
+    font-size: 16px;
+    color: #C9AB83;
+}
+
+.titulo-danzas {
+    margin-top: 35px;
+}
+
+.titulo-danzas h3 {
+    font-family: "Cormorant Garamond", serif;
+    font-size: 60px;
+    line-height: 64px;
+    font-weight: 600;
+    color: #F3ECE4;
+    margin: 0;
+}
+
+.titulo-danzas h3 em {
+    display: block;
+    color: #C9AB83;
+}
+
+.danzas-cultura .titulo-danzas p {
+    width: 750px;
+    font-size: 20px;
+    line-height: 30px;
+    text-align: left;
+    color: #F3ECE4;
+    margin: 25px 0 0;
+}
+
+.galeria-danzas {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    margin-top: 50px;
+}
+
+.danza-tradicional {
+    width: 47%;
+}
+
+.danza-awa {
+    margin-top: 80px;
+}
+
+.marco-danza {
+    padding: 8px;
+    border: 1px solid #C9AB83;
+    overflow: hidden;
+}
+
+.marco-danza img {
+    display: block;
+    width: 100%;
+    height: 350px;
+    object-fit: cover;
+    transition: transform 0.4s;
+}
+
+.marco-danza:hover img {
+    transform: scale(1.05);
+}
+
+.danza-tradicional span {
+    display: block;
+    font-family: "Noto Serif JP", serif;
+    font-size: 18px;
+    color: #C9AB83;
+    margin-top: 25px;
+}
+
+.danza-tradicional h4 {
+    font-family: "Cormorant Garamond", serif;
+    font-size: 44px;
+    font-weight: 600;
+    color: #F3ECE4;
+    margin: 15px 0;
+}
+
+.linea-danza {
+    width: 60px;
+    height: 2px;
+    background-color: #C9AB83;
+    margin: 20px 0;
+}
+
+.danzas-cultura .danza-tradicional p {
+    width: 100%;
+    font-size: 20px;
+    line-height: 30px;
+    text-align: left;
+    color: #F3ECE4;
+    margin: 0;
+}
+
+.danzas-cultura p.frase-cierre-danzas {
+    width: 100%;
+    color: #C9AB83;
+    font-family: "Cormorant Garamond", serif;
+    font-size: 32px;
+    font-style: italic;
+    text-align: center;
+    border-top: 1px solid #C9AB83;
+    padding-top: 35px;
+    margin: 60px 0 0;
+}
+
+/* ==================================
+   CULTURA - GASTRONOMÍA
+================================== */
+
+.seccion-gastronomia {
+    background-color: #E8DCC8;
+    padding: 60px 0;
+}
+
+.encabezado-gastronomia {
+    display: flex;
+    justify-content: space-between;
+    border-bottom: 1px solid #C9AB83;
+    padding-bottom: 20px;
+    font-size: 16px;
+    color: #681D29;
+}
+
+.presentacion-gastronomia {
+    position: relative;
+    padding: 45px 0 30px;
+}
+
+.kanji-gastronomia {
+    position: absolute;
+    top: 0;
+    right: 30px;
+    font-family: "Noto Serif JP", serif;
+    font-size: 240px;
+    color: #D9C7AD;
+}
+
+.presentacion-gastronomia h2 {
+    position: relative;
+    font-family: "Cormorant Garamond", serif;
+    font-size: 76px;
+    line-height: 76px;
+    font-weight: 600;
+    color: #302522;
+    margin: 0;
+}
+
+.presentacion-gastronomia h2 em {
+    display: block;
+    color: #681D29;
+}
+
+.seccion-gastronomia .presentacion-gastronomia p {
+    position: relative;
+    width: 650px;
+    font-size: 22px;
+    line-height: 30px;
+    text-align: left;
+    color: #302522;
+    margin: 25px 0 0;
+}
+
+.puesto-yatai {
+    position: relative;
+    margin-top: 40px;
+}
+
+
+.pie-yatai {
+    display: flex;
+    justify-content: space-between;
+    border-bottom: 1px solid #C9AB83;
+    padding: 25px 0;
+    margin-top: 25px;
+    font-size: 20px;
+    color: #681D29;
+}
+
+
+.historia-yatai {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    width: 100%;
+    max-width: 1200px;
+    margin: 60px auto 0;
+}
+
+.marco-foto-yatai {
+    width: 43%;
+    padding: 10px;
+    border: 1px solid #C9AB83;
+    box-sizing: border-box;
+    overflow: hidden;
+}
+
+.marco-foto-yatai img {
+    display: block;
+    width: 100%;
+    height: auto;
+    transition: transform 0.4s;
+}
+
+.marco-foto-yatai:hover img {
+    transform: scale(1.05);
+}
+
+.texto-yatai {
+    width: 50%;
+}
+
+.texto-yatai span {
+    font-family: "Noto Serif JP", serif;
+    font-size: 24px;
+    color: #681D29;
+}
+
+.texto-yatai h3 {
+    font-family: "Cormorant Garamond", serif;
+    font-size: 58px;
+    line-height: 60px;
+    font-weight: 600;
+    color: #302522;
+    margin: 20px 0;
+}
+
+.texto-yatai h3 em {
+    display: block;
+    color: #681D29;
+}
+
+.linea-yatai {
+    width: 65px;
+    height: 2px;
+    background-color: #C9AB83;
+    margin: 25px 0;
+}
+
+.historia-yatai .texto-yatai p {
+    width: 100%;
+    font-size: 21px;
+    line-height: 30px;
+    text-align: left;
+    color: #302522;
+    margin: 0 0 20px;
+}
+
+.composicion-yatai {
+    position: relative;
+    width: 85%;
+    margin: 0 auto;
+}
+
+.estructura-yatai {
+    display: block;
+    width: 100%;
+    height: auto;
+}
+
+.cartel-yatai {
+    position: absolute;
+    top: 5%;
+    left: 0;
+    width: 100%;
+    text-align: center;
+    font-family: "Noto Serif JP", serif;
+    font-size: 42px;
+    color: #E8DCC8;
+}
+
+.cortinas-yatai {
+    position: absolute;
+    top: 32%;
+    left: 4%;
+    width: 92%;
+    display: flex;
+    justify-content: space-around;
+}
+
+.cortinas-yatai span {
+    font-family: "Noto Serif JP", serif;
+    font-size: 36px;
+    color: #E8DCC8;
+}
+
+.comida-yatai {
+    position: absolute;
+    width: 15%;
+    height: auto;
+    bottom: 21%;
+    transition: transform 0.3s;
+}
+
+.comida-takoyaki {
+    left: 16%;
+}
+
+.comida-yakisoba {
+    left: 42.5%;
+}
+
+.comida-dango {
+    width: 5%;
+    left: 74%;
+    bottom: 21%;
+}
+
+.comida-yatai:hover {
+    transform: scale(1.10);
+}
+
+/* ==================================
+   CULTURA - MENÚ GASTRONÓMICO
+================================== */
+
+.menu-gastronomia {
+    width: 100%;
+    max-width: 1200px;
+    box-sizing: border-box;
+    background-color: #F3ECE4;
+    border: 1px solid #C9AB83;
+    padding: 50px;
+    margin: 80px auto 0;
+}
+
+.encabezado-menu-gastronomia {
+    text-align: center;
+    border-bottom: 1px solid #C9AB83;
+    padding-bottom: 35px;
+}
+
+.encabezado-menu-gastronomia span {
+    font-family: "Noto Serif JP", serif;
+    font-size: 24px;
+    color: #681D29;
+}
+
+.encabezado-menu-gastronomia h3 {
+    font-size: 58px;
+    font-weight: 600;
+    color: #681D29;
+    margin: 15px 0;
+}
+
+.menu-gastronomia .encabezado-menu-gastronomia p {
+    width: 100%;
+    font-size: 22px;
+    font-style: italic;
+    text-align: center;
+    color: #302522;
+    margin: 0;
+}
+
+.plato-gastronomia {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 35px 30px;
+    border-bottom: 1px solid #C9AB83;
+}
+
+.plato-gastronomia img {
+    width: 200px;
+    height: auto;
+    transition: transform 0.4s;
+}
+
+.plato-gastronomia:hover img {
+    transform: scale(1.08);
+}
+
+.texto-plato {
+    width: 75%;
+}
+
+.texto-plato span {
+    font-family: "Noto Serif JP", serif;
+    font-size: 18px;
+    color: #681D29;
+}
+
+.texto-plato h4 {
+    font-size: 40px;
+    color: #681D29;
+    margin: 10px 0;
+}
+
+.menu-gastronomia .texto-plato p {
+    width: 100%;
+    font-size: 20px;
+    line-height: 30px;
+    text-align: left;
+    color: #302522;
+    margin: 0;
+}
+
+.postres-gastronomia {
+    padding-top: 40px;
+}
+
+.postres-gastronomia h3 {
+    font-size: 46px;
+    color: #681D29;
+    text-align: center;
+    margin: 0 0 35px;
+}
+
+.galeria-postres {
+    display: flex;
+    justify-content: space-between;
+}
+
+.postre-japones {
+    width: 30%;
+    text-align: center;
+}
+
+.postre-japones img {
+    display: block;
+    height: 160px;
+    width: auto;
+    margin: 0 auto 25px;
+    transition: transform 0.4s;
+}
+
+.postre-japones:hover img {
+    transform: scale(1.08);
+}
+
+.postre-japones span {
+    font-family: "Noto Serif JP", serif;
+    font-size: 18px;
+    color: #681D29;
+}
+
+.postre-japones h4 {
+    font-size: 32px;
+    color: #681D29;
+    margin: 10px 0;
+}
+
+.menu-gastronomia .postre-japones p {
+    width: 100%;
+    font-size: 18px;
+    line-height: 26px;
+    text-align: center;
+    color: #302522;
+    margin: 0;
+}
+
+/* ==================================
+   CULTURA - CIERRE GASTRONOMÍA
+================================== */
+
+.cierre-gastronomia {
+    width: 100%;
+    max-width: 1200px;
+    margin: 80px auto 0;
+}
+
+.encabezado-cierre-gastronomia {
+    display: flex;
+    justify-content: space-between;
+    border-bottom: 1px solid #C9AB83;
+    padding-bottom: 20px;
+    margin-bottom: 35px;
+    font-size: 16px;
+    color: #681D29;
+}
+
+.foto-preparacion {
+    height: 420px;
+    overflow: hidden;
+    position: relative;
+}
+
+.foto-preparacion img {
+    display: block;
+    width: 100%;
+    height: auto;
+    position: relative;
+    top: -180px;
+    transition: transform 0.4s;
+}
+
+.foto-preparacion:hover img {
+    transform: scale(1.05);
+}
+
+.franja-gastronomia {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background-color: #681D29;
+    padding: 45px 60px;
+}
+
+.sello-gastronomia {
+    width: 130px;
+    padding: 20px 0;
+    border: 1px solid #C9AB83;
+    font-family: "Noto Serif JP", serif;
+    font-size: 55px;
+    line-height: 70px;
+    text-align: center;
+    color: #C9AB83;
+}
+
+.texto-cierre-gastronomia {
+    width: 78%;
+}
+
+.texto-cierre-gastronomia h3 {
+    font-family: "Cormorant Garamond", serif;
+    font-size: 55px;
+    line-height: 58px;
+    font-weight: 600;
+    color: #F3ECE4;
+    margin: 0 0 25px;
+}
+
+.texto-cierre-gastronomia h3 em {
+    display: block;
+    color: #C9AB83;
+}
+
+.cierre-gastronomia .texto-cierre-gastronomia p {
+    width: 100%;
+    font-size: 21px;
+    line-height: 30px;
+    text-align: left;
+    color: #F3ECE4;
+    margin: 0;
+}
+
+.cierre-gastronomia p.frase-final-gastronomia {
+    width: 100%;
+    font-size: 26px;
+    font-style: italic;
+    text-align: center;
+    color: #681D29;
+    margin: 40px 0 0;
+}
+
+/* ==================================
+   CULTURA - ARQUITECTURA
+================================== */
+
+.seccion-arquitectura {
+    background-color: #F3ECE4;
+    padding: 60px 0;
+}
+
+.seccion-arquitectura .contenedor-cultura {
+    width: 1200px;
+    margin: 0 auto;
+}
+
+.encabezado-arquitectura {
+    display: flex;
+    justify-content: space-between;
+    border-bottom: 1px solid #C9AB83;
+    padding-bottom: 20px;
+    font-size: 16px;
+    color: #681D29;
+}
+
+.presentacion-arquitectura {
+    position: relative;
+    padding: 45px 0 30px;
+}
+
+.kanji-arquitectura {
+    position: absolute;
+    top: 0;
+    right: 30px;
+    font-family: "Noto Serif JP", serif;
+    font-size: 240px;
+    color: #E8DCC8;
+}
+
+.presentacion-arquitectura h2 {
+    position: relative;
+    font-family: "Cormorant Garamond", serif;
+    font-size: 76px;
+    line-height: 76px;
+    font-weight: 600;
+    color: #302522;
+    margin: 0;
+}
+
+.presentacion-arquitectura h2 em {
+    display: block;
+    color: #681D29;
+}
+
+.seccion-arquitectura .presentacion-arquitectura p {
+    position: relative;
+    width: 650px;
+    font-size: 22px;
+    line-height: 30px;
+    text-align: left;
+    color: #302522;
+    margin: 25px 0 0;
+}
+
+.paisaje-arquitectura {
+    position: relative;
+    height: 420px;
+    margin-top: 40px;
+    overflow: hidden;
+    border-bottom: 2px solid #C9AB83;
+}
+
+.sol-arquitectura {
+    position: absolute;
+    width: 340px;
+    height: 340px;
+    border-radius: 50%;
+    background-color: #E8DCC8;
+    left: 430px;
+    top: 15px;
+}
+
+.montana-arquitectura {
+    position: absolute;
+    width: 0;
+    height: 0;
+    border-left: 280px solid transparent;
+    border-right: 280px solid transparent;
+    border-bottom: 260px solid #DFD0B8;
+    bottom: 0;
+}
+
+.montana-uno {
+    left: -80px;
+}
+
+.montana-dos {
+    left: 320px;
+    border-bottom-color: #D1BDA0;
+}
+
+.montana-tres {
+    right: -100px;
+}
+
+.edificios-arquitectura {
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    width: 100%;
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-end;
+}
+
+.edificio-japones {
+    width: 30%;
+    text-align: center;
+}
+
+.edificio-japones img {
+    display: block;
+    width: 90%;
+    height: auto;
+    margin: 0 auto;
+    transition: transform 0.4s;
+}
+
+.edificio-pagoda img {
+    width: auto;
+    height: 390px;
+}
+
+.edificio-japones:hover img {
+    transform: scale(1.05);
+}
+
+.referencias-arquitectura {
+    display: flex;
+    justify-content: space-between;
+}
+
+.referencia-edificio {
+    width: 30%;
+    text-align: center;
+}
+
+.numero-arquitectura {
+    position: relative;
+    display: block;
+    width: 42px;
+    height: 42px;
+    line-height: 42px;
+    border-radius: 50%;
+    background-color: #681D29;
+    color: #F3ECE4;
+    font-size: 18px;
+    margin: -22px auto 25px;
+}
+
+.nombre-arquitectura {
+    font-family: "Noto Serif JP", serif;
+    font-size: 22px;
+    color: #681D29;
+}
+
+.referencia-edificio h3 {
+    font-size: 36px;
+    color: #681D29;
+    margin: 15px 0;
+}
+
+.referencias-arquitectura .referencia-edificio p {
+    width: 100%;
+    font-size: 20px;
+    text-align: center;
+    color: #302522;
+    margin: 0;
+}
+
+.seccion-arquitectura p.frase-arquitectura {
+    width: 100%;
+    border-top: 1px solid #C9AB83;
+    padding-top: 30px;
+    margin: 50px 0 0;
+    font-size: 26px;
+    font-style: italic;
+    text-align: center;
+    color: #681D29;
+}
+
+/* ==================================
+   ARQUITECTURA - ESPACIOS
+================================== */
+
+.detalle-arquitectura {
+    width: 100%;
+    max-width: 1200px;
+    margin: 80px auto 0;
+}
+
+.etiqueta-arquitectura {
+    display: flex;
+    justify-content: space-between;
+    color: #681D29;
+    font-size: 16px;
+    border-bottom: 1px solid #C9AB83;
+    padding-bottom: 20px;
+    margin-bottom: 45px;
+}
+
+.composicion-arquitectura {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.foto-arquitectura {
+    width: 43%;
+    height: 550px;
+    border: 1px solid #C9AB83;
+    padding: 8px;
+    overflow: hidden;
+    box-sizing: border-box;
+}
+
+.foto-arquitectura img {
+    display: block;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: transform 0.5s;
+}
+
+.foto-arquitectura:hover img {
+    transform: scale(1.05);
+}
+
+.texto-arquitectura {
+    width: 48%;
+}
+
+.japones-arquitectura {
+    font-family: "Noto Serif JP", serif;
+    font-size: 22px;
+    color: #681D29;
+}
+
+.texto-arquitectura h3 {
+    font-family: "Cormorant Garamond", serif;
+    font-size: 60px;
+    font-weight: 600;
+    line-height: 62px;
+    color: #302522;
+    margin: 25px 0;
+}
+
+.texto-arquitectura h3 em {
+    display: block;
+    color: #681D29;
+}
+
+.linea-arquitectura {
+    width: 65px;
+    height: 2px;
+    background-color: #C9AB83;
+    margin: 30px 0;
+}
+
+.seccion-arquitectura .texto-arquitectura p {
+    width: 100%;
+    font-size: 22px;
+    line-height: 32px;
+    text-align: left;
+    color: #302522;
+    margin: 0 0 20px;
+}
+
+.ubicacion-arquitectura {
+    display: block;
+    font-size: 16px;
+    color: #681D29;
+    margin-top: 35px;
+}
+
+/* CIERRE ARQUITECTURA */
+
+.cierre-arquitectura {
+    width: 100%;
+    max-width: 1200px;
+    box-sizing: border-box;
+    background-color: #681D29;
+    text-align: center;
+    padding: 55px 40px;
+    margin: 80px auto 0;
+}
+
+.cierre-arquitectura span {
+    display: block;
+    font-family: "Noto Serif JP", serif;
+    font-size: 65px;
+    color: #C9AB83;
+}
+
+.cierre-arquitectura h3 {
+    font-size: 48px;
+    font-weight: 600;
+    line-height: 52px;
+    color: #F3ECE4;
+    margin: 25px 0;
+}
+
+.cierre-arquitectura h3 em {
+    display: block;
+    color: #C9AB83;
+}
+
+.seccion-arquitectura .cierre-arquitectura p {
+    width: 100%;
+    font-size: 22px;
+    color: #F3ECE4;
+    text-align: center;
+    margin: 20px 0 0;
+}
+
+/* ==================================
+   05. CULTURA - ARTE Y ARTESANÍA
+================================== */
+
+.seccion-arte {
+    background-color: #E8DCC8;
+    padding: 60px 0 80px;
+}
+
+.contenedor-arte {
+    width: 100%;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+.encabezado-arte {
+    display: flex;
+    justify-content: space-between;
+    border-bottom: 1px solid #C9AB83;
+    padding-bottom: 20px;
+    font-size: 16px;
+    color: #681D29;
+}
+
+.presentacion-arte {
+    position: relative;
+    padding: 45px 0 40px;
+}
+
+.kanji-arte {
+    position: absolute;
+    top: 0;
+    right: 30px;
+    font-family: "Noto Serif JP", serif;
+    font-size: 240px;
+    color: #D4C3A8;
+}
+
+.presentacion-arte h2 {
+    position: relative;
+    font-family: "Cormorant Garamond", serif;
+    font-size: 76px;
+    line-height: 76px;
+    font-weight: 600;
+    color: #302522;
+    margin: 0;
+}
+
+.presentacion-arte h2 em {
+    display: block;
+    color: #681D29;
+}
+
+.seccion-arte .presentacion-arte p {
+    position: relative;
+    width: 650px;
+    font-size: 22px;
+    line-height: 30px;
+    text-align: left;
+    color: #302522;
+    margin: 30px 0 0;
+}
+
+/* GALERÍA UKIYO-E */
+
+.galeria-ukiyoe {
+    width: 100%;
+    box-sizing: border-box;
+    background-color: #F3ECE4;
+    border: 1px solid #C9AB83;
+    padding: 35px;
+    margin: 35px auto 0;
+}
+
+.marco-ukiyoe {
+    width: 100%;
+    box-sizing: border-box;
+    background-color: #302522;
+    border: 2px solid #C9AB83;
+    padding: 20px;
+    overflow: hidden;
+}
+
+.marco-ukiyoe img {
+    display: block;
+    width: 100%;
+    height: auto;
+    transition: transform 0.5s;
+}
+
+.marco-ukiyoe:hover img {
+    transform: scale(1.03);
+}
+
+.ficha-obra {
+    display: flex;
+    justify-content: space-between;
+    font-size: 16px;
+    color: #681D29;
+    padding: 20px 0;
+    border-bottom: 1px solid #C9AB83;
+}
+
+/* INFORMACIÓN DE LA OBRA */
+
+.informacion-ukiyoe {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 40px 0 15px;
+}
+
+.titulo-ukiyoe {
+    width: 40%;
+}
+
+.titulo-ukiyoe span {
+    font-size: 20px;
+    color: #681D29;
+}
+
+.titulo-ukiyoe h3 {
+    font-family: "Cormorant Garamond", serif;
+    font-size: 64px;
+    font-weight: 600;
+    color: #302522;
+    margin: 15px 0;
+}
+
+.titulo-ukiyoe em {
+    display: block;
+    font-size: 26px;
+    color: #681D29;
+}
+
+.descripcion-ukiyoe {
+    width: 55%;
+    box-sizing: border-box;
+    border-left: 1px solid #C9AB83;
+    padding-left: 35px;
+}
+
+.seccion-arte .descripcion-ukiyoe p {
+    width: 100%;
+    font-size: 22px;
+    line-height: 32px;
+    text-align: left;
+    color: #302522;
+    margin: 0 0 20px;
+}
+
+/* TÉCNICAS ARTÍSTICAS TRADICIONALES */
+
+.tecnicas-arte {
+    margin-top: 80px;
+}
+
+.encabezado-tecnicas {
+    display: flex;
+    justify-content: space-between;
+    border-bottom: 1px solid #C9AB83;
+    padding-bottom: 20px;
+    font-size: 16px;
+    color: #681D29;
+}
+
+.titulo-tecnicas {
+    font-family: "Cormorant Garamond", serif;
+    font-size: 48px;
+    font-weight: 600;
+    color: #302522;
+    margin: 35px 0 40px;
+}
+
+.tecnica-artistica {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 40px 0;
+    border-bottom: 1px solid #C9AB83;
+}
+
+.imagen-tecnica {
+    position: relative;
+    width: 45%;
+    height: 380px;
+    background-color: #F3ECE4;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    overflow: hidden;
+}
+
+.imagen-tecnica img {
+    position: relative;
+    display: block;
+    width: 75%;
+    transition: transform 0.5s;
+}
+
+.imagen-tecnica:hover img {
+    transform: scale(1.08);
+}
+
+/* ORIGAMI */
+
+.circulo-origami {
+    position: absolute;
+    width: 290px;
+    height: 290px;
+    border-radius: 50%;
+    background-color: #D9C6A7;
+}
+
+.imagen-origami img {
+    width: 75%;
+}
+
+/* SHODŌ */
+
+.imagen-shodo {
+    border: 1px solid #C9AB83;
+    box-sizing: border-box;
+}
+
+.imagen-shodo img {
+    width: auto;
+    max-width: 80%;
+    max-height: 320px;
+}
+
+/* TEXTOS DE LAS TÉCNICAS */
+
+.texto-tecnica {
+    width: 48%;
+}
+
+.texto-tecnica span {
+    font-size: 20px;
+    color: #681D29;
+}
+
+.texto-tecnica h3 {
+    font-family: "Cormorant Garamond", serif;
+    font-size: 60px;
+    font-weight: 600;
+    color: #302522;
+    margin: 15px 0 10px;
+}
+
+.texto-tecnica em {
+    display: block;
+    font-size: 28px;
+    color: #681D29;
+}
+
+.linea-tecnica {
+    width: 60px;
+    height: 2px;
+    background-color: #C9AB83;
+    margin: 25px 0;
+}
+
+.seccion-arte .texto-tecnica p {
+    width: 100%;
+    font-size: 22px;
+    line-height: 32px;
+    text-align: left;
+    color: #302522;
+    margin: 0 0 20px;
+}
+
+/* CALIGRAFÍA JAPONESA */
+
+.papel-shodo {
+    position: relative;
+    width: 250px;
+    height: 310px;
+    background-color: #E8DCC8;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+.caracter-shodo {
+    font-family: "Noto Serif JP", serif;
+    font-size: 105px;
+    font-weight: 700;
+    line-height: 115px;
+    color: #302522;
+}
+
+.sello-shodo {
+    position: absolute;
+    bottom: 18px;
+    right: 18px;
+    width: 40px;
+    height: 40px;
+    background-color: #963B45;
+    color: #E8DCC8;
+    font-family: "Noto Serif JP", serif;
+    font-size: 24px;
+    line-height: 40px;
+    text-align: center;
+}
+
+/* ========================================
+   CULTURA - KINTSUGI
+======================================== */
+
+.bloque-kintsugi {
+    width: 100%;
+    max-width: 1200px;
+    margin: 60px auto 0;
+}
+
+.encabezado-kintsugi {
+    display: flex;
+    justify-content: space-between;
+    border-bottom: 1px solid #C9AB83;
+    padding-bottom: 20px;
+    margin-bottom: 35px;
+    color: #681D29;
+    font-size: 18px;
+}
+
+.composicion-kintsugi {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    background-color: #302522;
+    padding: 45px;
+}
+
+.imagen-kintsugi {
+    width: 52%;
+}
+
+.imagen-kintsugi img {
+    display: block;
+    width: 100%;
+    border: 1px solid #C9AB83;
+}
+
+.imagen-kintsugi span {
+    display: block;
+    color: #C9AB83;
+    font-size: 18px;
+    margin-top: 15px;
+}
+
+.texto-kintsugi {
+    width: 42%;
+}
+
+.texto-kintsugi span {
+    color: #C9AB83;
+    font-size: 16px;
+    letter-spacing: 2px;
+}
+
+.texto-kintsugi h3 {
+    font-size: 48px;
+    line-height: 1.1;
+    color: #F3ECE4;
+    margin: 20px 0;
+    font-weight: 600;
+}
+
+.texto-kintsugi h3 em {
+    display: block;
+    color: #C9AB83;
+    font-weight: 400;
+}
+
+.linea-kintsugi {
+    width: 60px;
+    height: 2px;
+    background-color: #C9AB83;
+    margin: 25px 0;
+}
+
+.texto-kintsugi p {
+    color: #F3ECE4;
+    font-size: 20px;
+    line-height: 1.6;
+    margin-bottom: 20px;
+}
+
+.frase-kintsugi {
+    text-align: center;
+    font-size: 26px;
+    font-style: italic;
+    color: #681D29;
+    margin: 45px 0 0;
+}
+
+/* ========================================
+   CULTURA - 06 COSTUMBRES
+======================================== */
+
+.costumbres-cultura {
+    background-color: #F3ECE4;
+    padding: 80px 0;
+}
+
+.contenedor-costumbres {
+    width: 1200px;
+    margin: 0 auto;
+}
+
+.encabezado-costumbres {
+    display: flex;
+    justify-content: space-between;
+    color: #681D29;
+    font-size: 16px;
+    border-bottom: 1px solid #C9AB83;
+    padding-bottom: 20px;
+}
+
+/* INTRODUCCIÓN */
+.introduccion-costumbres {
+    text-align: center;
+    padding: 40px 0 60px;
+}
+
+
+.japones-costumbres {
+    font-family: "Noto Serif JP", serif;
+    font-size: 38px;
+    color: #681D29;
+    letter-spacing: 5px;
+}
+
+/* COMPOSICIÓN VECTORIAL */
+
+.ilustracion-costumbres {
+    width: 700px;
+    height: 340px;
+    position: relative;
+    margin: 10px auto;
+}
+
+.circulo-costumbres {
+    width: 330px;
+    height: 330px;
+    background-color: #E8DCC8;
+    border-radius: 50%;
+    position: absolute;
+    top: 5px;
+    left: 185px;
+}
+
+.cuenco-costumbres {
+    width: 420px;
+    position: absolute;
+    left: 65px;
+    bottom: 25px;
+}
+
+.chasen-costumbres {
+    width: 135px;
+    position: absolute;
+    right: 90px;
+    bottom: 35px;
+    transform: rotate(15deg);
+}
+
+.introduccion-costumbres h2 {
+    font-size: 80px;
+    font-weight: 600;
+    line-height: 1.1;
+    color: #302522;
+    margin: 10px 0 25px;
+}
+
+.introduccion-costumbres h2 em {
+    display: block;
+    font-weight: 400;
+    color: #681D29;
+}
+
+.linea-costumbres {
+    width: 65px;
+    height: 2px;
+    background-color: #C9AB83;
+    margin: 30px auto;
+}
+
+.introduccion-costumbres p {
+    font-size: 22px;
+    color: #302522;
+    line-height: 1.5;
+}
+
+/* CEREMONIA DEL TÉ */
+
+.ceremonia-costumbres {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border-top: 1px solid #C9AB83;
+    padding-top: 60px;
+}
+
+
+.imagen-ceremonia {
+    width: 56%;
+}
+
+.imagen-ceremonia img {
+    display: block;
+    width: 100%;
+    border: 8px solid #681D29;
+    box-sizing: border-box;
+}
+
+.texto-ceremonia {
+    width: 38%;
+}
+
+
+.texto-ceremonia span {
+    font-size: 18px;
+    color: #681D29;
+}
+
+.texto-ceremonia h3 {
+    font-size: 60px;
+    font-weight: 600;
+    line-height: 1.1;
+    color: #302522;
+    margin: 20px 0;
+}
+
+
+.texto-ceremonia h3 em {
+    display: block;
+    color: #681D29;
+    font-weight: 400;
+}
+
+.linea-ceremonia {
+    width: 60px;
+    height: 2px;
+    background-color: #C9AB83;
+    margin: 25px 0;
+}
+
+.texto-ceremonia p {
+    font-size: 22px;
+    line-height: 1.6;
+    color: #302522;
+    margin-bottom: 25px;
+}
+
+.kanji-circulo-costumbres {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    text-align: center;
+    font-family: "Noto Serif JP", serif;
+    font-size: 230px;
+    font-weight: 400;
+    color: #C9AB83;
+    opacity: 0.45;
+}
+
+/* ========================================
+   CULTURA - VALORES JAPONESES
+======================================== */
+
+.valores-costumbres {
+    width: 100%;
+    margin: 90px auto 0;
+}
+
+.encabezado-valores {
+    display: flex;
+    justify-content: space-between;
+    border-bottom: 1px solid #C9AB83;
+    padding-bottom: 20px;
+    font-size: 16px;
+    color: #681D29;
+}
+
+/* INTRODUCCIÓN */
+
+.introduccion-valores {
+    position: relative;
+    padding: 40px 0 50px;
+}
+
+.kanji-valores-fondo {
+    position: absolute;
+    right: 40px;
+    top: 10px;
+    font-family: "Noto Serif JP", serif;
+    font-size: 200px;
+    color: #E8DCC8;
+}
+
+.introduccion-valores h3 {
+    position: relative;
+    font-size: 64px;
+    font-weight: 600;
+    line-height: 1.1;
+    color: #302522;
+    margin: 0 0 25px;
+}
+
+.introduccion-valores h3 em {
+    display: block;
+    color: #681D29;
+    font-weight: 400;
+}
+
+.introduccion-valores p {
+    position: relative;
+    width: 60%;
+    font-size: 22px;
+    line-height: 1.5;
+    color: #302522;
+    margin: 0;
+}
+
+/* FILAS DE VALORES */
+
+.fila-valores {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border-top: 1px solid #C9AB83;
+    padding: 35px 0;
+}
+
+.simbolo-valores {
+    width: 30%;
+    height: 240px;
+    background-color: #E8DCC8;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.simbolo-valores span {
+    font-family: "Noto Serif JP", serif;
+    font-size: 110px;
+    color: #681D29;
+}
+
+.simbolo-omotenashi {
+    background-color: #681D29;
+}
+
+.simbolo-omotenashi span {
+    font-size: 55px;
+    line-height: 1.4;
+    text-align: center;
+    color: #E8DCC8;
+}
+
+/* TEXTOS */
+
+.texto-valores {
+    width: 64%;
+}
+
+.texto-valores span {
+    font-size: 18px;
+    color: #681D29;
+}
+
+.texto-valores h4 {
+    font-size: 52px;
+    font-weight: 600;
+    color: #681D29;
+    margin: 12px 0;
+}
+
+.texto-valores em {
+    display: block;
+    font-size: 26px;
+    color: #302522;
+    margin-bottom: 18px;
+}
+
+.texto-valores p {
+    font-size: 21px;
+    line-height: 1.6;
+    color: #302522;
+    margin: 0;
+}
+
+/* FRASE FINAL */
+
+.frase-valores {
+    border-top: 1px solid #C9AB83;
+    padding-top: 40px;
+    margin: 0;
+    text-align: center;
+    font-size: 28px;
+    font-style: italic;
+    color: #681D29;
+}
+
+/* ========================================
+   CULTURA - 07 CIERRE
+======================================== */
+
+.cierre-cultura {
+    background-color: #681D29;
+    padding: 80px 0;
+    margin-bottom: 0;
+}
+
+.contenedor-cierre-cultura {
+    width: 1200px;
+    margin: 0 auto;
+}
+
+.encabezado-cierre-cultura {
+    display: flex;
+    justify-content: space-between;
+    font-size: 16px;
+    color: #C9AB83;
+    border-bottom: 1px solid #C9AB83;
+    padding-bottom: 20px;
+}
+
+/* BIOMBO CULTURAL */
+
+.biombo-cultura {
+    display: flex;
+    justify-content: center;
+    width: 810px;
+    margin: 60px auto 50px;
+}
+
+.panel-cierre-cultura {
+    position: relative;
+    width: 33.33%;
+    height: 420px;
+    border: 1px solid #C9AB83;
+    box-sizing: border-box;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-decoration: none;
+    overflow: hidden;
+}
+
+.panel-historia-cultura {
+    background-color: #302522;
+}
+
+.panel-festivales-cultura {
+    background-color: #963B45;
+}
+
+.panel-identidad-cultura {
+    background-color: #C9AB83;
+}
+
+/* VECTORES */
+
+.panel-cierre-cultura img {
+    width: 180px;
+    height: 220px;
+    object-fit: contain;
+    transition: transform 0.4s;
+}
+
+.panel-cierre-cultura:hover img {
+    transform: scale(1.08);
+}
+
+/* TEXTOS DEL BIOMBO */
+
+.panel-cierre-cultura span {
+    font-family: "Noto Serif JP", serif;
+    font-size: 40px;
+    color: #C9AB83;
+    margin-top: 20px;
+}
+
+.panel-cierre-cultura h3 {
+    font-size: 26px;
+    font-weight: 500;
+    color: #F3ECE4;
+    margin: 10px 0;
+}
+
+.panel-identidad-cultura span,
+.panel-identidad-cultura h3 {
+    color: #681D29;
+}
+
+/* MENSAJE FINAL */
+
+.mensaje-cierre-cultura {
+    text-align: center;
+}
+
+.mensaje-cierre-cultura span {
+    font-family: "Noto Serif JP", serif;
+    font-size: 22px;
+    letter-spacing: 3px;
+    color: #C9AB83;
+}
+
+.mensaje-cierre-cultura h2 {
+    font-size: 64px;
+    font-weight: 600;
+    line-height: 1.2;
+    color: #F3ECE4;
+    margin: 25px 0;
+}
+
+.mensaje-cierre-cultura h2 em {
+    display: block;
+    font-weight: 400;
+    color: #C9AB83;
+}
+
+.linea-cierre-cultura {
+    width: 65px;
+    height: 2px;
+    background-color: #C9AB83;
+    margin: 30px auto;
+}
+
+.mensaje-cierre-cultura p {
+    width: 750px;
+    margin: 0 auto 35px;
+    font-size: 22px;
+    line-height: 1.6;
+    color: #F3ECE4;
+}
+
+/* BOTÓN FINAL */
+
+.boton-cierre-cultura {
+    display: inline-block;
+    border: 1px solid #C9AB83;
+    padding: 16px 40px;
+    font-size: 22px;
+    color: #F3ECE4;
+    text-decoration: none;
+    transition: background-color 0.3s;
+}
+
+.boton-cierre-cultura:hover {
+    background-color: #C9AB83;
+    color: #681D29;
+}
+
+.kanji-torii,
+.kanji-farol,
+.kanji-abanico {
+    position: absolute;
+    font-family: 'Noto Serif JP', serif;
+    font-weight: 700;
+    text-align: center;
+    width: 100%;
+    left: 0;
+    line-height: 1;
+    z-index: 2;
+}
+
+/* Kanji del torii */
+
+.panel-cierre-cultura .kanji-torii {
+    font-size: 18px;
+    color: #681D29;
+    top: 67px;
+}
+
+/* Kanji del farol */
+
+.panel-cierre-cultura .kanji-farol {
+    font-size: 55px;
+    color: #681D29;
+    top: 92px;
+}
+
+/* Kanji del abanico */
+
+.panel-cierre-cultura .kanji-abanico {
+    font-size: 35px;
+    color: #F3ECE4;
+    top: 85px;
+}
+
+
+/* =====================================
+   INTERACCIÓN TARJETAS DE CREENCIAS
+===================================== */
+
+.tarjetas-creencias input {
+    display: none;
+}
+
+.tarjetas-creencias .tarjeta-creencia {
+    cursor: pointer;
+    background-color: #E8DCC8;
+    transition: background-color 0.3s;
+}
+
+.tarjeta-creencia .kanji-creencia {
+    display: block;
+    font-family: "Noto Serif JP", serif;
+    font-size: 42px;
+    color: #681D29;
+}
+
+.tarjeta-creencia .texto-creencia {
+    display: block;
+}
+
+.tarjeta-creencia .titulo-creencia {
+    display: block;
+    font-family: "Cormorant Garamond", serif;
+    font-size: 26px;
+    font-weight: 600;
+    color: #302522;
+    margin-top: 15px;
+}
+
+.tarjeta-creencia .descripcion-creencia {
+    display: block;
+    font-family: "Cormorant Garamond", serif;
+    font-size: 20px;
+    font-weight: 400;
+    color: #302522;
+    line-height: 28px;
+}
+
+.tarjeta-creencia .linea-tarjeta {
+    display: block;
+    width: 45px;
+    height: 2px;
+    background-color: #C9AB83;
+    margin: 16px 0;
+}
+
+
+
+/* FONDO BORDÓ AL SELECCIONAR */
+
+#creencia-kami:checked~.tarjeta-kami,
+#creencia-sintoismo:checked~.tarjeta-sintoismo,
+#creencia-santuarios:checked~.tarjeta-santuarios {
+    background-color: #681D29;
+}
+
+/* TEXTO CLARO AL SELECCIONAR */
+
+#creencia-kami:checked~.tarjeta-kami span,
+#creencia-sintoismo:checked~.tarjeta-sintoismo span,
+#creencia-santuarios:checked~.tarjeta-santuarios span {
+    color: #F3ECE4;
+}
+
+/* KANJI DORADO AL SELECCIONAR */
+
+#creencia-kami:checked~.tarjeta-kami .kanji-creencia,
+#creencia-sintoismo:checked~.tarjeta-sintoismo .kanji-creencia,
+#creencia-santuarios:checked~.tarjeta-santuarios .kanji-creencia {
+    color: #C9AB83;
+}
+
+/* CORRECCIÓN CEREMONIA DE HISTORIA */
+
+.ceremonia-origen .grabado-ceremonia {
+    width: 60%;
+}
+
+.ceremonia-origen .texto-ceremonia {
+    width: 35%;
+}
+
+.ceremonia-origen .texto-ceremonia h3 {
+    font-family: "Cormorant Garamond", serif;
+    font-size: 46px;
+    font-weight: 600;
+    font-style: italic;
+    color: #681D29;
+    margin: 20px 0;
+}
+
+.ceremonia-origen .texto-ceremonia p {
+    font-size: 20px;
+    line-height: 30px;
+    color: #302522;
+}
+
+.ceremonia-origen .etiqueta-ceremonia {
+    font-size: 16px;
+    color: #681D29;
+}
+
+.ceremonia-origen .referencia-origen {
+    font-size: 16px;
+}
+
+/* REDES SOCIALES DEL FOOTER */
+
+.redes-sociales {
+    display: flex;
+    align-items: center;
+    justify-content: flex-start;
+    margin-top: 25px;
+}
+
+.redes-sociales a {
+    margin: 0 20px 0 0;
+}
+
+.redes-sociales img {
+    display: block;
+    width: 32px;
+    height: 32px;
+    object-fit: contain;
+    transition: transform 0.4s;
+}
+
+.redes-sociales a:hover img {
+    transform: scale(1.15);
+}
+
+.acceso-cultura-index {
+    text-align: center;
+    margin-top: 40px;
+}
+
+.boton-cultura-index {
+    display: inline-block;
+    width: 340px;
+    height: 110px;
+    background-image: url("img/boton\ 1.png");
+    background-size: contain;
+    background-repeat: no-repeat;
+    background-position: center;
+    color: #F3ECE4;
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 20px;
+    font-weight: 600;
+    text-align: center;
+    line-height: 110px;
+    text-decoration: none;
+    opacity: 1;
+    transition: transform 0.4s;
+}
+
+.boton-cultura-index:hover {
+    transform: scale(1.05);
+    opacity: 1;
+}
+.pagina-cultura main {
+    padding-bottom: 0;
+    margin-bottom: 0;
+}
+
+.pagina-cultura .pie-pagina {
+    margin-top: 0;
+}
+
+.pagina-cultura .pie-pagina::before {
+    display: none;
+}
